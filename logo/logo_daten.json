@@ -9449,6 +9449,268 @@
      ]
     }
    ]
+  },
+  {
+   "datum": "2026-11-27",
+   "wochentag": "Freitag",
+   "zeit": "19:25",
+   "url": "https://www.logo.de/logo-vom-freitag-27-november-2026-102.html",
+   "streitfrage": {
+    "text": "Soll ein Präsident mitreden dürfen, wer Chef einer großen Firma wird?",
+    "optionen": [
+     "ja",
+     "nein",
+     "weiß ich noch nicht"
+    ]
+   },
+   "beitraege": [
+    {
+     "titel": "Wintereinbruch",
+     "kurz": "In Teilen Deutschlands ist es kalt geworden, an manchen Orten hat es geschneit. logo! berichtet über das Winterwetter und was es für die Menschen bedeutet.",
+     "themen": [
+      "Umwelt, Klima & Energie",
+      "Verkehr & Mobilität"
+     ],
+     "politisch": false,
+     "fragen": [
+      {
+       "typ": "kreuz",
+       "text": "Vermute zuerst: Welche Probleme kann plötzlicher Schnee machen? Dann hör genau hin.",
+       "optionen": [
+        "glatte Straßen",
+        "Unfälle",
+        "Verspätungen bei Bus und Bahn",
+        "Stromausfälle"
+       ],
+       "mehrere": true
+      },
+      {
+       "typ": "satz",
+       "text": "Was kannst du selbst tun, damit du bei Glätte sicher zur Schule kommst?"
+      }
+     ]
+    },
+    {
+     "titel": "logo! erklärt: Nvidia und Jensen Huang",
+     "kurz": "Nvidia ist eine Firma aus den USA, die besondere Computer-Chips für Künstliche Intelligenz baut. Ihr Chef Jensen Huang musste die Firma verlassen und durfte wenige Tage später zurückkommen. logo! erklärt, was da los war.",
+     "themen": [
+      "Wirtschaft & Preise",
+      "Digitales & Medien",
+      "Welt & Internationales"
+     ],
+     "politisch": true,
+     "link": "https://www.logo.de/logo-erklaert-nvidia-100.html",
+     "fragen": [
+      {
+       "typ": "kreuz",
+       "text": "Wofür braucht man die Chips von Nvidia vor allem?",
+       "optionen": [
+        "für Künstliche Intelligenz",
+        "für Handy-Akkus",
+        "für Elektroautos",
+        "für Fernsehsender"
+       ],
+       "mehrere": false
+      },
+      {
+       "typ": "satz",
+       "text": "Warum ist es wichtig, wer eine so große Firma leitet?"
+      }
+     ]
+    },
+    {
+     "titel": "Laura Freigang gesperrt",
+     "kurz": "Die Fußball-Nationalspielerin Laura Freigang darf 16 Monate lang nicht spielen. Sie hat dreimal nicht richtig angegeben, wo sie für Dopingkontrollen zu finden ist. Sie verpasst deshalb die Weltmeisterschaft 2027.",
+     "themen": [
+      "Sport",
+      "Gesundheit & Ernährung"
+     ],
+     "politisch": false,
+     "link": "https://www.zdfheute.de/sport/fussball-dfb-frauen-wada-sperrt-laura-freigang-100.html",
+     "fragen": [
+      {
+       "typ": "kreuz",
+       "text": "Warum wurde Laura Freigang gesperrt?",
+       "optionen": [
+        "Sie hat Kontrollen verpasst.",
+        "Sie hat verbotene Mittel genommen.",
+        "Sie hat einen Schiri beleidigt.",
+        "Sie hat den Verein gewechselt."
+       ],
+       "mehrere": false
+      },
+      {
+       "typ": "satz",
+       "text": "Warum müssen Sportler immer sagen, wo man sie für Kontrollen findet?"
+      }
+     ]
+    },
+    {
+     "titel": "Ziegen als Brandschutz",
+     "kurz": "Ziegen fressen Gras und Büsche. logo! zeigt, wie Tiere dabei helfen können, dass Feuer sich nicht so leicht ausbreitet.",
+     "themen": [
+      "Natur & Wissen",
+      "Umwelt, Klima & Energie"
+     ],
+     "politisch": false,
+     "fragen": [
+      {
+       "typ": "kreuz",
+       "text": "Vermute zuerst: Wie können Ziegen gegen Brände helfen? Dann hör genau hin.",
+       "optionen": [
+        "Sie fressen trockene Pflanzen weg.",
+        "Sie trampeln Flammen aus.",
+        "Sie warnen mit lautem Meckern.",
+        "Sie graben Wassergräben."
+       ],
+       "mehrere": false
+      },
+      {
+       "typ": "satz",
+       "text": "Welchen Vorteil haben Ziegen gegenüber Maschinen?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "datum": "2026-11-28",
+   "wochentag": "Samstag",
+   "zeit": "19:50",
+   "url": "https://www.logo.de/logo-vom-samstag-28-november-2026-102.html",
+   "streitfrage": {
+    "text": "Soll der Staat beim Geld für Schulen sparen dürfen, wenn er insgesamt sparen muss?",
+    "optionen": [
+     "ja",
+     "nein",
+     "weiß ich noch nicht"
+    ]
+   },
+   "beitraege": [
+    {
+     "titel": "Bildungsprotest Hamburg",
+     "kurz": "In Hamburg haben Schülerinnen und Schüler, Eltern und Lehrkräfte demonstriert. Die Stadt will bei den Schulen sparen. Die Demonstrierenden befürchten zum Beispiel größere Klassen und weniger Angebote am Nachmittag.",
+     "themen": [
+      "Schule & Bildung",
+      "Protest & Beteiligung",
+      "Regierung & Parlament"
+     ],
+     "politisch": true,
+     "link": "https://www.gew-hamburg.de/themen/bildungspolitik/2026-11/gemeinsam-gegen-die-kuerzungen",
+     "fragen": [
+      {
+       "typ": "kreuz",
+       "text": "Wovor haben die Demonstrierenden Angst?",
+       "optionen": [
+        "größere Klassen",
+        "weniger Nachmittagsangebote",
+        "weniger Hilfe für einzelne Kinder",
+        "längere Sommerferien"
+       ],
+       "mehrere": true
+      },
+      {
+       "typ": "satz",
+       "text": "Was würde sich für dich ändern, wenn deine Klasse viel größer wäre?"
+      }
+     ]
+    },
+    {
+     "titel": "Buntes Laub",
+     "kurz": "Im Herbst färben sich die Blätter vieler Bäume gelb, rot und braun. logo! erklärt, wie es dazu kommt.",
+     "themen": [
+      "Natur & Wissen"
+     ],
+     "politisch": false,
+     "fragen": [
+      {
+       "typ": "kreuz",
+       "text": "Vermute zuerst: Warum werden Blätter im Herbst bunt? Dann hör genau hin.",
+       "optionen": [
+        "Der grüne Farbstoff wird abgebaut.",
+        "Die Blätter bekommen Sonnenbrand.",
+        "Der Regen wäscht die Farbe aus.",
+        "Die Bäume trinken weniger Wasser."
+       ],
+       "mehrere": false
+      },
+      {
+       "typ": "satz",
+       "text": "Warum werfen viele Bäume im Winter ihre Blätter ab?"
+      }
+     ]
+    },
+    {
+     "titel": "Handfurzer",
+     "kurz": "Manche Menschen können mit den Händen lustige Geräusche machen, die wie ein Pups klingen. logo! stellt jemanden vor, der das besonders gut kann.",
+     "themen": [
+      "Gesellschaft & Zusammenleben"
+     ],
+     "politisch": false,
+     "fragen": [
+      {
+       "typ": "kreuz",
+       "text": "Vermute zuerst: Wie entsteht das Geräusch? Dann hör genau hin.",
+       "optionen": [
+        "Luft wird zwischen den Händen herausgedrückt.",
+        "Die Haut reibt aneinander.",
+        "Die Finger knacken.",
+        "Ein kleines Gerät steckt in der Hand."
+       ],
+       "mehrere": false
+      },
+      {
+       "typ": "satz",
+       "text": "Warum üben Menschen so ein ungewöhnliches Talent so lange?"
+      }
+     ]
+    },
+    {
+     "titel": "Hagia Sophia",
+     "kurz": "Die Hagia Sophia in Istanbul in der Türkei ist ein sehr altes und berühmtes Gebäude. Sie wird gerade aufwendig repariert und verstärkt, damit sie zum Beispiel Erdbeben besser übersteht.",
+     "themen": [
+      "Geschichte",
+      "Kultur & Feiertage",
+      "Welt & Internationales"
+     ],
+     "politisch": false,
+     "fragen": [
+      {
+       "typ": "kreuz",
+       "text": "Schätz zuerst: Wie alt ist die Hagia Sophia ungefähr?",
+       "optionen": [
+        "etwa 200 Jahre",
+        "etwa 500 Jahre",
+        "etwa 1500 Jahre",
+        "etwa 3000 Jahre"
+       ],
+       "mehrere": false
+      },
+      {
+       "typ": "satz",
+       "text": "Warum gibt man so viel Geld aus, um ein altes Gebäude zu erhalten?"
+      }
+     ]
+    },
+    {
+     "titel": "Fußballer",
+     "kurz": "Zum Schluss geht es in der Sendung um Fußball. logo! stellt einen Fußballer vor.",
+     "themen": [
+      "Sport"
+     ],
+     "politisch": false,
+     "fragen": [
+      {
+       "typ": "satz",
+       "text": "Hör genau hin: Was macht diesen Fußballer besonders?"
+      },
+      {
+       "typ": "satz",
+       "text": "Was müsste ein Fußballer tun, damit er für dich ein Vorbild ist?"
+      }
+     ]
+    }
+   ]
   }
  ]
 }
