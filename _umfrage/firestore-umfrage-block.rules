@@ -1,0 +1,68 @@
+    // ===================== Schülerumfrage (umfrage/) =====================
+    // Eigene Klassen nur für die Umfrage. Dokument-ID = Kinder-Code (10 Zeichen, steckt im Link der Kinder).
+    // Lehrkraft einer Klasse = wer den geheimen Schlüssel aus ihrem persönlichen Link kennt.
+    // Der Link trägt das Gerät (anonyme Firebase-Anmeldung) unter umf_klassen/{k}/lehrer/{uid} ein.
+    // Verwaltung (anlegen, Link erneuern, löschen): nur isTeacher() (Justins Konto).
+    function umfOwner(k) {
+      return isTeacher() || (request.auth != null
+        && exists(/databases/$(database)/documents/umf_klassen/$(k)/lehrer/$(request.auth.uid)));
+    }
+    function umfKlasse(d) {
+      return d.keys().hasOnly(['klasse', 'anrede', 'name', 'runde', 'version', 'offen', 'runden', 'at'])
+        && d.klasse is string && d.klasse.size() > 0 && d.klasse.size() <= 20
+        && d.anrede in ['Herr', 'Frau']
+        && d.name is string && d.name.size() <= 30
+        && d.runde is int && d.version in ['lang', 'kurz'] && d.offen is bool
+        && d.runden is list && d.runden.size() <= 40
+        && d.at is int;
+    }
+    function umfOffen(k, r) {
+      let c = get(/databases/$(database)/documents/umf_klassen/$(k)).data;
+      return c.offen == true && c.runde == r;
+    }
+    match /umf_klassen/{k} {
+      allow get: if true;                       // Kinder brauchen Anrede und laufende Runde
+      allow list: if isTeacher();
+      allow create: if isTeacher() && k.size() == 10 && umfKlasse(request.resource.data);
+      allow update: if umfOwner(k) && umfKlasse(request.resource.data)
+        && (isTeacher() || request.resource.data.klasse == resource.data.klasse);
+      allow delete: if isTeacher();
+
+      match /lehrer/{uid} {
+        allow create, update: if request.auth != null && request.auth.uid == uid
+          && request.resource.data.keys().hasOnly(['key'])
+          && request.resource.data.key == get(/databases/$(database)/documents/umf_schluessel/$(k)).data.key;
+        allow get: if request.auth != null && request.auth.uid == uid;
+        allow list, delete: if isTeacher();
+      }
+      match /umfrage_antworten/{id} {
+        allow create: if request.resource.data.keys().hasOnly(['r', 'v', 'a'])
+          && request.resource.data.r is int
+          && request.resource.data.v in ['lang', 'kurz']
+          && request.resource.data.a is string && request.resource.data.a.size() <= 400
+          && request.resource.data.a.matches('^[A-Da-z0-9=.;]*$')
+          && umfOffen(k, request.resource.data.r);
+        allow read, delete: if umfOwner(k);
+      }
+      match /umfrage_texte/{id} {
+        allow create: if request.resource.data.keys().hasOnly(['r', 'f', 't'])
+          && request.resource.data.r is int
+          && request.resource.data.f in ['d1', 'd2']
+          && request.resource.data.t is string && request.resource.data.t.size() > 0 && request.resource.data.t.size() <= 600
+          && umfOffen(k, request.resource.data.r);
+        allow read, delete: if umfOwner(k);
+      }
+      // Gesprächswunsch: erst nach dem Abschicken gefragt, eigenes Dokument ohne Bezug zu den Antworten
+      match /umfrage_gespraech/{id} {
+        allow create: if request.resource.data.keys().hasOnly(['r', 'name'])
+          && request.resource.data.r is int
+          && request.resource.data.name is string && request.resource.data.name.size() > 0 && request.resource.data.name.size() <= 40
+          && umfOffen(k, request.resource.data.r);
+        allow read, delete: if umfOwner(k);
+      }
+    }
+    // Geheime Schlüssel: niemand liest sie außer der Verwaltung (die Regeln oben prüfen sie mit get())
+    match /umf_schluessel/{k} {
+      allow read, write: if isTeacher();
+    }
+
