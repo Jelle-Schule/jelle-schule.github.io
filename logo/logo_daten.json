@@ -9711,6 +9711,177 @@
      ]
     }
    ]
+  },
+  {
+   "datum": "2026-11-29",
+   "wochentag": "Sonntag",
+   "zeit": "19:50",
+   "url": "https://www.zdf.de/video/magazine/logo-154/logo-vom-sonntag-29-november-2026-102",
+   "streitfrage": {
+    "text": "Sollten private Böller an Silvester auch in Deutschland verboten werden?",
+    "optionen": [
+     "ja",
+     "nein",
+     "weiß ich noch nicht"
+    ]
+   },
+   "beitraege": [
+    {
+     "titel": "Erdbeben in Los Angeles",
+     "kurz": "In der Stadt Los Angeles in den USA hat am Samstag die Erde gebebt. Das Beben war ziemlich stark. Nach ersten Berichten wurde aber niemand verletzt.",
+     "themen": [
+      "Welt & Internationales",
+      "Natur & Wissen"
+     ],
+     "politisch": false,
+     "fragen": [
+      {
+       "typ": "kreuz",
+       "text": "Vermute zuerst: Welche Folgen hatte das Beben? Dann hör genau hin.",
+       "optionen": [
+        "Fenster am Flughafen gingen kaputt",
+        "Flüge hatten Verspätung",
+        "viele Häuser stürzten ein",
+        "es gab eine Tsunami-Warnung"
+       ],
+       "mehrere": true
+      },
+      {
+       "typ": "satz",
+       "text": "Warum gibt es in Kalifornien so oft Erdbeben?"
+      }
+     ]
+    },
+    {
+     "titel": "Weihnachtsmärkte am 1. Advent",
+     "kurz": "Am Sonntag war der erste Advent. In vielen Städten haben jetzt die Weihnachtsmärkte geöffnet.",
+     "themen": [
+      "Kultur & Feiertage",
+      "Gesellschaft & Zusammenleben"
+     ],
+     "politisch": false,
+     "fragen": [
+      {
+       "typ": "kreuz",
+       "text": "Vermute zuerst: Warum gehen die Leute gern auf den Weihnachtsmarkt?",
+       "optionen": [
+        "Essen und Trinken",
+        "Geschenke kaufen",
+        "Freunde treffen",
+        "Lichter und Stimmung"
+       ],
+       "mehrere": true
+      },
+      {
+       "typ": "satz",
+       "text": "Was gehört für dich zur Adventszeit unbedingt dazu?"
+      }
+     ]
+    },
+    {
+     "titel": "Abstimmung zum Böllerverbot in der Schweiz",
+     "kurz": "In der Schweiz haben die Menschen abgestimmt: Laute Böller und Raketen sollen für Privatleute verboten werden. Etwa 60 von 100 Abstimmenden waren dafür. Öffentliche Feuerwerke bei Festen bleiben erlaubt.",
+     "themen": [
+      "Wahlen & Demokratie",
+      "Europa",
+      "Umwelt, Klima & Energie"
+     ],
+     "politisch": true,
+     "link": "https://www.zdfheute.de/politik/ausland/schweiz-referndum-volksabstimmung-boellerverbot-100.html",
+     "fragen": [
+      {
+       "typ": "kreuz",
+       "text": "Mit welchen Gründen warben die Befürworter für das Verbot?",
+       "optionen": [
+        "Tiere bekommen Angst",
+        "der Lärm stresst",
+        "die Luft wird verschmutzt",
+        "Feuerwerk ist zu teuer"
+       ],
+       "mehrere": true
+      },
+      {
+       "typ": "satz",
+       "text": "Wer freut sich über das Verbot – und wer ärgert sich darüber?"
+      }
+     ]
+    },
+    {
+     "titel": "Foto des Monats",
+     "kurz": "logo! zeigt ein besonderes Foto aus dem November und erzählt, was dahintersteckt.",
+     "themen": [
+      "Digitales & Medien"
+     ],
+     "politisch": false,
+     "fragen": [
+      {
+       "typ": "kreuz",
+       "text": "Vermute zuerst: Was macht ein Foto zu einem besonderen Foto?",
+       "optionen": [
+        "der richtige Moment",
+        "besonderes Licht",
+        "eine spannende Geschichte",
+        "eine teure Kamera"
+       ],
+       "mehrere": true
+      },
+      {
+       "typ": "satz",
+       "text": "Warum wurde wohl gerade dieses Foto ausgewählt?"
+      }
+     ]
+    },
+    {
+     "titel": "logo! erklärt: Nebel",
+     "kurz": "Im Herbst und Winter ist es oft neblig. logo! erklärt, wie Nebel entsteht.",
+     "themen": [
+      "Natur & Wissen"
+     ],
+     "politisch": false,
+     "fragen": [
+      {
+       "typ": "kreuz",
+       "text": "Vermute zuerst: Woraus besteht Nebel? Dann hör genau hin.",
+       "optionen": [
+        "aus winzigen Wassertröpfchen",
+        "aus Rauch von Schornsteinen",
+        "aus Staub in der Luft",
+        "aus Abgasen von Autos"
+       ],
+       "mehrere": false
+      },
+      {
+       "typ": "satz",
+       "text": "Was passiert im Straßenverkehr, wenn dichter Nebel ist?"
+      }
+     ]
+    },
+    {
+     "titel": "Väter im Gefängnis lesen ihren Kindern vor",
+     "kurz": "logo! zeigt ein Projekt, bei dem Väter im Gefängnis ihren Kindern Geschichten vorlesen. So halten sie Kontakt, obwohl sie ihre Kinder nur selten sehen.",
+     "themen": [
+      "Gesellschaft & Zusammenleben"
+     ],
+     "politisch": false,
+     "fragen": [
+      {
+       "typ": "kreuz",
+       "text": "Vermute zuerst: Wie kommen die Geschichten zu den Kindern? Dann hör genau hin.",
+       "optionen": [
+        "als Tonaufnahme",
+        "bei einem Besuch",
+        "per Videoanruf",
+        "als Brief mit Bildern"
+       ],
+       "mehrere": false
+      },
+      {
+       "typ": "satz",
+       "text": "Wie geht es wohl einem Kind, dessen Papa im Gefängnis ist?"
+      }
+     ]
+    }
+   ]
   }
  ]
 }
