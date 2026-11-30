@@ -3560,8 +3560,10 @@ async function openInvite(k, t){
     startTeacher();
   } catch(e){
     history.replaceState(null, '', location.pathname + location.search + '#lehrer');
-    mount(teacherShell(h('div', { class: 'tsec' }, ic('lock', 'big-i'), h('h2', null, 'Dieser Link gilt nicht (mehr).'),
-      h('p', null, 'Bitte bei der Person, die dir den Link geschickt hat, einen neuen holen.'))));
+    const gesperrt = e && /admin-restricted|operation-not-allowed/.test(e.code || '');
+    mount(teacherShell(h('div', { class: 'tsec' }, ic('lock', 'big-i'),
+      h('h2', null, gesperrt ? 'Der Zugang für Kolleginnen und Kollegen ist noch nicht freigeschaltet.' : 'Dieser Link gilt nicht (mehr).'),
+      h('p', null, gesperrt ? 'Bitte bei der Person melden, die dir den Link geschickt hat. Der Link selbst ist in Ordnung.' : 'Bitte bei der Person, die dir den Link geschickt hat, einen neuen holen.'))));
   }
 }
 
