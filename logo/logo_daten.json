@@ -9882,6 +9882,151 @@
      ]
     }
    ]
+  },
+  {
+   "datum": "2026-11-30",
+   "wochentag": "Montag",
+   "zeit": "19:50",
+   "url": "https://www.zdf.de/video/magazine/logo-154/logo-vom-montag-30-november-2026-102",
+   "streitfrage": {
+    "text": "Sollten Jugendliche schon mit 16 Jahren den Bundestag wählen dürfen?",
+    "optionen": [
+     "ja",
+     "nein",
+     "weiß ich noch nicht"
+    ]
+   },
+   "beitraege": [
+    {
+     "titel": "Wahl in Spanien",
+     "kurz": "In Spanien haben die Menschen am Sonntag ein neues Parlament gewählt. Die Partei PP hat die meisten Stimmen bekommen. Für eine Regierung allein reicht es aber nicht.",
+     "themen": [
+      "Wahlen & Demokratie",
+      "Europa"
+     ],
+     "politisch": true,
+     "fragen": [
+      {
+       "typ": "kreuz",
+       "text": "Was bedeutet es, wenn eine Partei keine eigene Mehrheit hat?",
+       "optionen": [
+        "sie braucht Partner für die Regierung",
+        "die Wahl muss sofort wiederholt werden",
+        "der König bestimmt die Regierung",
+        "die Partei darf nicht regieren"
+       ],
+       "mehrere": false
+      },
+      {
+       "typ": "satz",
+       "text": "Warum ist es schwierig, wenn Parteien zusammen regieren müssen?"
+      }
+     ]
+    },
+    {
+     "titel": "Masern – einfach erklärt",
+     "kurz": "Masern sind eine Krankheit, die von einem Virus ausgelöst wird. Sie steckt sehr leicht an. Gegen Masern kann man sich impfen lassen.",
+     "themen": [
+      "Gesundheit & Ernährung",
+      "Natur & Wissen"
+     ],
+     "politisch": false,
+     "fragen": [
+      {
+       "typ": "kreuz",
+       "text": "Welche Zeichen gehören typisch zu Masern?",
+       "optionen": [
+        "roter Ausschlag auf der Haut",
+        "hohes Fieber",
+        "Husten und Schnupfen",
+        "Bauchschmerzen nach dem Essen"
+       ],
+       "mehrere": true
+      },
+      {
+       "typ": "satz",
+       "text": "Warum schützt eine Impfung nicht nur dich, sondern auch andere?"
+      }
+     ]
+    },
+    {
+     "titel": "Preis für kreativen Lehrer",
+     "kurz": "Ein Lehrer hat einen Preis bekommen, weil er seinen Unterricht besonders kreativ gestaltet.",
+     "themen": [
+      "Schule & Bildung"
+     ],
+     "politisch": false,
+     "fragen": [
+      {
+       "typ": "kreuz",
+       "text": "Vermute zuerst: Was macht einen Lehrer preiswürdig? Dann hör genau hin.",
+       "optionen": [
+        "neue Ideen im Unterricht",
+        "er hört den Schülern gut zu",
+        "er gibt besonders gute Noten",
+        "er arbeitet viel mit Projekten"
+       ],
+       "mehrere": true
+      },
+      {
+       "typ": "satz",
+       "text": "Was müsste ein Lehrer tun, damit du gern in seinen Unterricht gehst?"
+      }
+     ]
+    },
+    {
+     "titel": "Riesige Marching Band",
+     "kurz": "In Caracas, der Hauptstadt von Venezuela, sind fast 14.000 Musikerinnen, Musiker und Tänzer zusammen durch die Straßen gezogen. Damit haben sie einen Weltrekord für die größte Marschkapelle aufgestellt.",
+     "themen": [
+      "Kultur & Feiertage",
+      "Welt & Internationales"
+     ],
+     "politisch": false,
+     "link": "https://au.news.yahoo.com/caracas-parade-breaks-guinness-record-201014378.html",
+     "fragen": [
+      {
+       "typ": "kreuz",
+       "text": "Schätz zuerst: Wie viele Menschen machten bei der Marching Band mit?",
+       "optionen": [
+        "etwa 1.400",
+        "etwa 4.000",
+        "etwa 14.000",
+        "etwa 40.000"
+       ],
+       "mehrere": false
+      },
+      {
+       "typ": "satz",
+       "text": "Wie zählt man so viele Menschen, damit der Rekord wirklich stimmt?"
+      }
+     ]
+    },
+    {
+     "titel": "Haus zieht um",
+     "kurz": "Ein ganzes Haus wurde an einen anderen Platz gebracht – ohne es abzureißen.",
+     "themen": [
+      "Natur & Wissen"
+     ],
+     "politisch": false,
+     "fragen": [
+      {
+       "typ": "kreuz",
+       "text": "Vermute zuerst: Warum verschiebt man ein Haus, statt es abzureißen? Dann hör genau hin.",
+       "optionen": [
+        "das Haus ist alt und wertvoll",
+        "Platz für etwas Neues wird gebraucht",
+        "ein neues Haus wäre teurer",
+        "die Bewohner wollen umziehen"
+       ],
+       "mehrere": true
+      },
+      {
+       "typ": "satz",
+       "text": "Was ist beim Verschieben eines Hauses wohl am schwierigsten?"
+      }
+     ]
+    }
+   ]
   }
  ]
 }
