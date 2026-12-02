@@ -10027,6 +10027,127 @@
      ]
     }
    ]
+  },
+  {
+   "datum": "2026-12-01",
+   "wochentag": "Dienstag",
+   "zeit": "19:50",
+   "url": "https://www.zdf.de/video/magazine/logo-154/logo-vom-dienstag-1-dezember-2026-102",
+   "streitfrage": {
+    "text": "Sollte der Staat Firmen mit Geld helfen, damit Arbeitsplätze in Deutschland bleiben?",
+    "optionen": [
+     "ja",
+     "nein",
+     "weiß ich noch nicht"
+    ]
+   },
+   "beitraege": [
+    {
+     "titel": "Ford hört in Köln auf, Autos zu bauen",
+     "kurz": "Der Autohersteller Ford will ab Mitte 2028 in Köln keine Autos mehr bauen. Mehr als 2.000 Arbeitsplätze fallen weg. Einige Bereiche, zum Beispiel die Entwicklung, bleiben in Köln.",
+     "themen": [
+      "Wirtschaft & Preise",
+      "Verkehr & Mobilität"
+     ],
+     "politisch": true,
+     "link": "https://www.zdf.de/video/magazine/logo-154/ford-schliessung-koeln-104",
+     "fragen": [
+      {
+       "typ": "kreuz",
+       "text": "Welche Gründe nennt Ford für das Ende der Autoproduktion in Köln?",
+       "optionen": [
+        "Die Kosten in Köln sind zu hoch",
+        "Autos aus China sind billiger",
+        "Es werden weniger E-Autos gekauft als gedacht",
+        "Es gibt in Köln keine Arbeiter mehr"
+       ],
+       "mehrere": true
+      },
+      {
+       "typ": "satz",
+       "text": "Wen betrifft das Aus außer den Arbeitern noch? Denk an ihre Familien und die Stadt."
+      }
+     ]
+    },
+    {
+     "titel": "logo! erklärt: Alternativer Nobelpreis",
+     "kurz": "Neben dem Nobelpreis gibt es den sogenannten Alternativen Nobelpreis. Er geht oft an Menschen und Gruppen, die sich für Menschenrechte, Frieden und Gerechtigkeit einsetzen. 2026 bekommen ihn zwei Frauen und zwei Organisationen, die von Frauen geleitet werden.",
+     "themen": [
+      "Welt & Internationales",
+      "Gesellschaft & Zusammenleben"
+     ],
+     "politisch": true,
+     "link": "https://www.zdf.de/video/magazine/logo-154/alternativer-nobelpreis-einfach-erklaert-100",
+     "fragen": [
+      {
+       "typ": "kreuz",
+       "text": "Wofür bekommen Menschen oft den Alternativen Nobelpreis?",
+       "optionen": [
+        "für ihren Einsatz für Menschenrechte",
+        "für eine neue Erfindung in der Technik",
+        "für einen Rekord im Sport",
+        "für ein erfolgreiches Unternehmen"
+       ],
+       "mehrere": false
+      },
+      {
+       "typ": "satz",
+       "text": "Warum gibt es diesen Preis, obwohl es schon den Nobelpreis gibt?"
+      }
+     ]
+    },
+    {
+     "titel": "Obdachloser spendet Geld",
+     "kurz": "Ein Mann, der auf der Straße lebt und selbst wenig hat, hat Geld gespendet, um anderen Menschen zu helfen.",
+     "themen": [
+      "Gesellschaft & Zusammenleben"
+     ],
+     "politisch": false,
+     "fragen": [
+      {
+       "typ": "kreuz",
+       "text": "Vermute zuerst: Wie bekommt ein Obdachloser Geld zusammen? Dann hör genau hin.",
+       "optionen": [
+        "Pfandflaschen sammeln",
+        "Straßenzeitungen verkaufen",
+        "um Geld bitten",
+        "kleine Jobs erledigen"
+       ],
+       "mehrere": true
+      },
+      {
+       "typ": "satz",
+       "text": "Warum spendet jemand, der selbst sehr wenig hat? Was denkst du darüber?"
+      }
+     ]
+    },
+    {
+     "titel": "Kinderreporter Yan trifft Handball-Nationalspielerin",
+     "kurz": "Kinderreporter Yan trifft Katharina Filter. Sie ist Torhüterin in der deutschen Handball-Nationalmannschaft. Yan fragt sie unter anderem nach der Europameisterschaft und warum sie sich manchmal einsam fühlt.",
+     "themen": [
+      "Sport"
+     ],
+     "politisch": false,
+     "link": "https://www.zdf.de/video/magazine/logo-154/kinderreporter-yan-trifft-katharina-filter-100",
+     "fragen": [
+      {
+       "typ": "kreuz",
+       "text": "Vermute zuerst: Warum fühlt sich eine Torhüterin manchmal einsam? Dann hör genau hin.",
+       "optionen": [
+        "Sie steht allein im Tor",
+        "Sie ist oft lange von zu Hause weg",
+        "Sie trainiert oft anders als die anderen",
+        "Fehler im Tor fallen allen sofort auf"
+       ],
+       "mehrere": true
+      },
+      {
+       "typ": "satz",
+       "text": "Was würdest du eine Sportlerin fragen, wenn du Reporter wärst?"
+      }
+     ]
+    }
+   ]
   }
  ]
 }
