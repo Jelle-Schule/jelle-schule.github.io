@@ -10148,6 +10148,155 @@
      ]
     }
    ]
+  },
+  {
+   "datum": "2026-12-02",
+   "wochentag": "Mittwoch",
+   "zeit": "19:50",
+   "url": "https://www.zdf.de/video/magazine/logo-154/logo-vom-mittwoch-2-dezember-2026-102",
+   "streitfrage": {
+    "text": "Darf ein Land seine Grenze schließen, wenn es sich bedroht fühlt – auch wenn Familien dadurch getrennt werden?",
+    "optionen": [
+     "ja",
+     "nein",
+     "weiß ich noch nicht"
+    ]
+   },
+   "beitraege": [
+    {
+     "titel": "Überschwemmungen in Kalifornien",
+     "kurz": "Im US-Bundesstaat Kalifornien gibt es Überschwemmungen. Viele Menschen sind davon betroffen.",
+     "themen": [
+      "Umwelt, Klima & Energie",
+      "Welt & Internationales"
+     ],
+     "politisch": false,
+     "fragen": [
+      {
+       "typ": "kreuz",
+       "text": "Vermute zuerst: Was kann Überschwemmungen auslösen? Dann hör genau hin.",
+       "optionen": [
+        "sehr starker Regen",
+        "ein heftiger Sturm",
+        "schmelzender Schnee",
+        "ein gebrochener Damm"
+       ],
+       "mehrere": true
+      },
+      {
+       "typ": "satz",
+       "text": "Wen trifft eine Überschwemmung besonders hart? Warum?"
+      }
+     ]
+    },
+    {
+     "titel": "Estland schließt Grenze zu Russland",
+     "kurz": "Estland hat seit dem 1. Dezember alle Grenzübergänge nach Russland geschlossen. Die Regierung nennt Sicherheitsgründe: Sie will sich vor sogenannten hybriden Angriffen schützen. Russland kritisiert die Schließung.",
+     "themen": [
+      "Europa",
+      "Krieg & Konflikte",
+      "Gewalt & Sicherheit"
+     ],
+     "politisch": true,
+     "link": "https://www.logo.de/estland-grenze-russland-geschlossen-100.html",
+     "fragen": [
+      {
+       "typ": "kreuz",
+       "text": "Warum hat Estland seine Grenze zu Russland geschlossen?",
+       "optionen": [
+        "Estland fühlt sich von Russland bedroht",
+        "In Russland ist eine Krankheit ausgebrochen",
+        "Estland will Geld für Grenzkontrollen sparen",
+        "An der Grenze wird eine neue Straße gebaut"
+       ],
+       "mehrere": false
+      },
+      {
+       "typ": "satz",
+       "text": "Wie geht es Familien, die auf beiden Seiten der Grenze leben?"
+      }
+     ]
+    },
+    {
+     "titel": "logo! erklärt: Gefahren von Streusalz",
+     "kurz": "Im Winter wird auf Straßen und Wegen Salz gestreut, damit sie nicht glatt sind. logo! erklärt, warum Streusalz auch Nachteile haben kann.",
+     "themen": [
+      "Umwelt, Klima & Energie",
+      "Natur & Wissen",
+      "Verkehr & Mobilität"
+     ],
+     "politisch": false,
+     "fragen": [
+      {
+       "typ": "kreuz",
+       "text": "Vermute zuerst: Wem kann Streusalz schaden? Dann hör genau hin.",
+       "optionen": [
+        "Bäumen am Straßenrand",
+        "Pfoten von Hunden",
+        "Autos und Brücken",
+        "dem Grundwasser"
+       ],
+       "mehrere": true
+      },
+      {
+       "typ": "satz",
+       "text": "Salz macht Straßen sicherer, schadet aber auch. Wie würdest du entscheiden?"
+      }
+     ]
+    },
+    {
+     "titel": "Starke Schwestern",
+     "kurz": "Ein Beitrag über Schwestern, die logo! als „starke Schwestern“ vorstellt. Was sie besonders macht, erfährst du in der Sendung.",
+     "themen": [
+      "Gesellschaft & Zusammenleben"
+     ],
+     "politisch": false,
+     "fragen": [
+      {
+       "typ": "kreuz",
+       "text": "Vermute zuerst: Wodurch sind die Schwestern stark? Dann hör genau hin.",
+       "optionen": [
+        "durch große Leistungen im Sport",
+        "durch Mut in einer schweren Lage",
+        "durch Einsatz für andere Menschen",
+        "durch Zusammenhalt in der Familie"
+       ],
+       "mehrere": true
+      },
+      {
+       "typ": "satz",
+       "text": "Was macht Geschwister füreinander stark? Nenne ein Beispiel."
+      }
+     ]
+    },
+    {
+     "titel": "Wünschewand in New York",
+     "kurz": "Am Times Square in New York können Menschen ihre Wünsche für das neue Jahr auf bunte Zettel schreiben. An Silvester werden die Zettel zu Konfetti.",
+     "themen": [
+      "Welt & Internationales",
+      "Kultur & Feiertage"
+     ],
+     "politisch": false,
+     "link": "https://www.logo.de/wishing-wall-new-york-100.html",
+     "fragen": [
+      {
+       "typ": "kreuz",
+       "text": "Was passiert an Silvester mit den Wunschzetteln?",
+       "optionen": [
+        "Sie werden zu Konfetti",
+        "Sie werden verbrannt",
+        "Sie kommen in ein Museum",
+        "Sie werden laut vorgelesen"
+       ],
+       "mehrere": false
+      },
+      {
+       "typ": "satz",
+       "text": "Welchen Wunsch für das neue Jahr würdest du aufschreiben? Warum?"
+      }
+     ]
+    }
+   ]
   }
  ]
 }
