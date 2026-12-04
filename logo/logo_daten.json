@@ -10297,6 +10297,129 @@
      ]
     }
    ]
+  },
+  {
+   "datum": "2026-12-03",
+   "wochentag": "Donnerstag",
+   "zeit": "19:50",
+   "url": "https://www.zdf.de/video/magazine/logo-154/logo-vom-donnerstag-3-dezember-2026-102",
+   "streitfrage": {
+    "text": "Sollte Deutschland seine Botschaft in Kiew offen lassen, obwohl dort Krieg ist?",
+    "optionen": [
+     "ja",
+     "nein",
+     "weiß ich noch nicht"
+    ]
+   },
+   "beitraege": [
+    {
+     "titel": "Drohne beschädigt deutsche Botschaft in Kiew",
+     "kurz": "Bei einem russischen Angriff auf Kiew ist eine Drohne nahe der deutschen Botschaft eingeschlagen. Fassade und Fenster wurden beschädigt, in der Botschaft wurde niemand verletzt. Deutschland hat deshalb den russischen Botschafter einbestellt.",
+     "themen": [
+      "Krieg & Konflikte",
+      "Welt & Internationales",
+      "Regierung & Parlament"
+     ],
+     "politisch": true,
+     "link": "https://www.zdfheute.de/politik/ausland/botschafter-einbestellung-ukraine-krieg-russland-100.html",
+     "fragen": [
+      {
+       "typ": "kreuz",
+       "text": "Wie hat Deutschland auf den Drohnen-Einschlag reagiert?",
+       "optionen": [
+        "Der russische Botschafter wurde einbestellt",
+        "Die Botschaft in Kiew wurde sofort geschlossen",
+        "Deutschland hat Soldaten nach Kiew geschickt",
+        "Deutschland hat den Kontakt zur Ukraine abgebrochen"
+       ],
+       "mehrere": false
+      },
+      {
+       "typ": "satz",
+       "text": "Warum ist eine Botschaft in einem anderen Land wichtig?"
+      }
+     ]
+    },
+    {
+     "titel": "logo! erklärt: Rote Liste und Artenschutz",
+     "kurz": "Auf der Roten Liste steht, welche Tier-, Pflanzen- und Pilzarten bedroht oder schon ausgestorben sind. logo! erklärt, wie die Liste funktioniert und warum sie für den Artenschutz wichtig ist.",
+     "themen": [
+      "Natur & Wissen",
+      "Umwelt, Klima & Energie"
+     ],
+     "politisch": false,
+     "fragen": [
+      {
+       "typ": "kreuz",
+       "text": "Vermute zuerst: Warum sind viele Tierarten bedroht? Dann hör genau hin.",
+       "optionen": [
+        "ihr Lebensraum wird zerstört",
+        "sie werden gejagt oder gefangen",
+        "das Klima verändert sich",
+        "fremde Arten verdrängen sie"
+       ],
+       "mehrere": true
+      },
+      {
+       "typ": "satz",
+       "text": "Was passiert in der Natur, wenn eine Tierart ganz verschwindet?"
+      }
+     ]
+    },
+    {
+     "titel": "400 Jahre altes Bilderbuch",
+     "kurz": "logo! stellt ein Bilderbuch vor, das rund 400 Jahre alt ist.",
+     "themen": [
+      "Geschichte",
+      "Kultur & Feiertage"
+     ],
+     "politisch": false,
+     "fragen": [
+      {
+       "typ": "kreuz",
+       "text": "Schätz zuerst: Womit wurden Bücher vor 400 Jahren meist hergestellt? Dann schau genau hin.",
+       "optionen": [
+        "von Hand gemalt und geschrieben",
+        "mit einer Druckerpresse gedruckt",
+        "mit Holzschnitten gedruckt",
+        "teils gedruckt, teils von Hand bemalt"
+       ],
+       "mehrere": true
+      },
+      {
+       "typ": "satz",
+       "text": "Was kann man aus einem so alten Buch über früher lernen?"
+      }
+     ]
+    },
+    {
+     "titel": "Kinderreporter trifft Bill und Tom",
+     "kurz": "Ein logo!-Kinderreporter trifft die Zwillinge Bill und Tom Kaulitz von der Band Tokio Hotel. Die beiden moderieren am 5. Dezember 2026 zum ersten Mal die ZDF-Show „Wetten, dass..?“.",
+     "themen": [
+      "Kultur & Feiertage",
+      "Digitales & Medien"
+     ],
+     "politisch": false,
+     "link": "https://www.zdfheute.de/panorama/prominente/wetten-dass-kaulitz-brueder-gottschalk-nachfolge-100.html",
+     "fragen": [
+      {
+       "typ": "kreuz",
+       "text": "Wen lösen Bill und Tom als Moderatoren von „Wetten, dass..?“ ab?",
+       "optionen": [
+        "Thomas Gottschalk",
+        "Markus Lanz",
+        "Stefan Raab",
+        "Günther Jauch"
+       ],
+       "mehrere": false
+      },
+      {
+       "typ": "satz",
+       "text": "Welche Frage würdest du Bill und Tom stellen? Warum?"
+      }
+     ]
+    }
+   ]
   }
  ]
 }
