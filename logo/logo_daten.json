@@ -10420,6 +10420,129 @@
      ]
     }
    ]
+  },
+  {
+   "datum": "2026-12-04",
+   "wochentag": "Freitag",
+   "zeit": "19:50",
+   "url": "https://www.zdf.de/video/magazine/logo-154/logo-vom-freitag-4-dezember-2026-102",
+   "streitfrage": {
+    "text": "Sollten Kinder ab 12 in ihrer Gemeinde bei wichtigen Entscheidungen mitbestimmen dürfen?",
+    "optionen": [
+     "ja",
+     "nein",
+     "weiß ich noch nicht"
+    ]
+   },
+   "beitraege": [
+    {
+     "titel": "Atom-Unfall in Russland",
+     "kurz": "In einem russischen Forschungszentrum für Atomtechnik hat es einen Unfall mit einem Brand gegeben, dabei sind Menschen gestorben. Die russischen Behörden sagen, es gebe keine Gefahr für Umwelt und Bevölkerung. Unabhängig prüfen lässt sich das bisher nicht.",
+     "themen": [
+      "Welt & Internationales",
+      "Gewalt & Sicherheit"
+     ],
+     "politisch": true,
+     "link": "https://www.zdfheute.de/politik/ausland/russland-atomzentrum-nischni-nowgorod-zwischenfall-100.html",
+     "fragen": [
+      {
+       "typ": "kreuz",
+       "text": "Was sagen Russlands Behörden über die Gefahr für die Menschen dort?",
+       "optionen": [
+        "Keine Gefahr, die Strahlung ist nicht erhöht",
+        "Alle Menschen in der Nähe müssen weg",
+        "Die Strahlung ist erhöht, aber harmlos",
+        "Über die Strahlung weiß man noch nichts"
+       ],
+       "mehrere": false
+      },
+      {
+       "typ": "satz",
+       "text": "Warum ist es schwer zu prüfen, ob die Angaben aus Russland stimmen?"
+      }
+     ]
+    },
+    {
+     "titel": "Kinder- und Jugendgipfel in Bonn",
+     "kurz": "In Bonn findet der erste Nationale Kinder- und Jugendgipfel der Bundesregierung statt. Junge Menschen aus ganz Deutschland sprechen dort mit Politikerinnen und Politikern über Themen, die ihnen wichtig sind.",
+     "themen": [
+      "Protest & Beteiligung",
+      "Regierung & Parlament",
+      "Wahlen & Demokratie"
+     ],
+     "politisch": true,
+     "link": "https://www.bmbfsfj.bund.de/bmbfsfj/aktuelles/pressemitteilungen/bundesjugendministerin-karin-prien-eroeffnet-nationalen-kinder-und-jugendgipfel-301546",
+     "fragen": [
+      {
+       "typ": "kreuz",
+       "text": "Schätz zuerst: Wie viele junge Menschen kommen zum Gipfel nach Bonn?",
+       "optionen": [
+        "etwa 50",
+        "etwa 500",
+        "etwa 5.000",
+        "etwa 50.000"
+       ],
+       "mehrere": false
+      },
+      {
+       "typ": "satz",
+       "text": "Welches Thema würdest du der Bundesregierung auf so einem Gipfel sagen? Warum?"
+      }
+     ]
+    },
+    {
+     "titel": "Sauberes Klassenzimmer",
+     "kurz": "In Rheinland-Pfalz gibt ein Bericht an, dass das Land viel Geld für das Putzen von Schulen ausgibt. Um Geld zu sparen, könnten Klassenzimmer seltener geputzt werden. logo! fragt, wie sauber Klassenzimmer sind.",
+     "themen": [
+      "Schule & Bildung",
+      "Wirtschaft & Preise"
+     ],
+     "politisch": true,
+     "link": "https://www.logo.de/saubere-dreckige-klassenzimmer-100.html",
+     "fragen": [
+      {
+       "typ": "kreuz",
+       "text": "Warum könnten Klassenzimmer in Rheinland-Pfalz bald seltener geputzt werden?",
+       "optionen": [
+        "Das Land will Geld sparen",
+        "Es gibt zu wenig Putzmittel",
+        "Die Kinder sollen selbst putzen",
+        "Die Schulen nutzen weniger Räume"
+       ],
+       "mehrere": false
+      },
+      {
+       "typ": "satz",
+       "text": "Was würde sich in deiner Klasse ändern, wenn nur noch selten geputzt wird?"
+      }
+     ]
+    },
+    {
+     "titel": "Milchstraße",
+     "kurz": "logo! berichtet über die Milchstraße, die Galaxie, in der auch unsere Erde und die Sonne liegen.",
+     "themen": [
+      "Natur & Wissen"
+     ],
+     "politisch": false,
+     "fragen": [
+      {
+       "typ": "kreuz",
+       "text": "Schätz zuerst: Wie viele Sterne gibt es ungefähr in unserer Milchstraße?",
+       "optionen": [
+        "ein paar Tausend",
+        "etwa eine Million",
+        "etwa eine Milliarde",
+        "über hundert Milliarden"
+       ],
+       "mehrere": false
+      },
+      {
+       "typ": "satz",
+       "text": "Warum kann niemand ein Foto der ganzen Milchstraße von außen machen?"
+      }
+     ]
+    }
+   ]
   }
  ]
 }
