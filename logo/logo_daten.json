@@ -10543,6 +10543,156 @@
      ]
     }
    ]
+  },
+  {
+   "datum": "2026-12-05",
+   "wochentag": "Samstag",
+   "zeit": "19:50",
+   "url": "https://www.zdf.de/video/magazine/logo-154/logo-vom-samstag-5-dezember-2026-102",
+   "streitfrage": {
+    "text": "Sollte man auf Batterien Pfand zahlen, das man bei Rückgabe zurückbekommt?",
+    "optionen": [
+     "ja",
+     "nein",
+     "weiß ich noch nicht"
+    ]
+   },
+   "beitraege": [
+    {
+     "titel": "„El Niño“: Grund für Extremwetter",
+     "kurz": "Im Pazifik ist das Meerwasser gerade viel wärmer als normal. Dieses Wetterphänomen heißt El Niño. Fachleute sagen, es ist so stark wie nie seit Beginn der Messungen und kann in vielen Ländern Überschwemmungen, Hitze und Dürre bringen.",
+     "themen": [
+      "Umwelt, Klima & Energie",
+      "Natur & Wissen"
+     ],
+     "politisch": false,
+     "link": "https://www.zdfheute.de/wissen/el-nino-wmo-wetterextreme-klimawandel-100.html",
+     "fragen": [
+      {
+       "typ": "kreuz",
+       "text": "Was passiert bei El Niño im Pazifik?",
+       "optionen": [
+        "Das Meerwasser wird ungewöhnlich warm",
+        "Das Meerwasser wird ungewöhnlich kalt",
+        "Der Meeresspiegel sinkt stark",
+        "Der Wind weht stärker als sonst"
+       ],
+       "mehrere": false
+      },
+      {
+       "typ": "satz",
+       "text": "Warum kann warmes Wasser im Pazifik Menschen auf der ganzen Welt betreffen?"
+      }
+     ]
+    },
+    {
+     "titel": "Batterien verschwunden?!",
+     "kurz": "Weltweit werden viele alte Batterien weggeworfen. Bei Millionen Tonnen weiß man nicht, wo sie gelandet sind. Das ist ein Problem, weil Batterien giftige Stoffe und wertvolle Rohstoffe enthalten.",
+     "themen": [
+      "Umwelt, Klima & Energie",
+      "Wirtschaft & Preise"
+     ],
+     "politisch": true,
+     "link": "https://logistik-heute.de/news/altbatterien-fuer-6-7-millionen-tonnen-fehlen-entsorgungsnachweise-296202.html",
+     "fragen": [
+      {
+       "typ": "kreuz",
+       "text": "Vermute zuerst: Wie viele alte Batterien werden weltweit nachweislich richtig entsorgt? Dann hör genau hin.",
+       "optionen": [
+        "etwa ein Viertel",
+        "etwas mehr als die Hälfte",
+        "etwa drei Viertel",
+        "fast alle"
+       ],
+       "mehrere": false
+      },
+      {
+       "typ": "satz",
+       "text": "Wo landen alte Batterien bei dir zu Hause? Was könntest du besser machen?"
+      }
+     ]
+    },
+    {
+     "titel": "Welttag des Ehrenamts",
+     "kurz": "Am 5. Dezember ist der Internationale Tag des Ehrenamts. Ehrenamtliche helfen freiwillig in ihrer Freizeit, zum Beispiel bei der Feuerwehr oder im Sportverein, und bekommen dafür kein oder nur wenig Geld. In Deutschland machen das rund 29 Millionen Menschen.",
+     "themen": [
+      "Gesellschaft & Zusammenleben",
+      "Kultur & Feiertage"
+     ],
+     "politisch": false,
+     "link": "https://www.logo.de/internationaler-tag-des-ehrenamts-100.html",
+     "fragen": [
+      {
+       "typ": "kreuz",
+       "text": "Was gehört zu einem Ehrenamt? Kreuze alles Passende an.",
+       "optionen": [
+        "freiwillig mitmachen",
+        "in der Freizeit helfen",
+        "ein festes Gehalt bekommen",
+        "sich für andere einsetzen"
+       ],
+       "mehrere": true
+      },
+      {
+       "typ": "satz",
+       "text": "Warum helfen Menschen ehrenamtlich, obwohl sie kaum Geld dafür bekommen?"
+      }
+     ]
+    },
+    {
+     "titel": "Handball-EM der Frauen",
+     "kurz": "Bei der Handball-Europameisterschaft der Frauen spielen 24 Mannschaften. Gastgeber sind Polen, Rumänien, Tschechien, die Slowakei und die Türkei. Die deutsche Mannschaft will bis zum Finalwochenende kommen.",
+     "themen": [
+      "Sport",
+      "Europa"
+     ],
+     "politisch": false,
+     "link": "https://www.zdfheute.de/sport/handball-frauen-em-2026-fragen-und-antworten-100.html",
+     "fragen": [
+      {
+       "typ": "kreuz",
+       "text": "Schätz zuerst: Wie viele Mannschaften spielen bei der EM mit?",
+       "optionen": [
+        "8",
+        "16",
+        "24",
+        "32"
+       ],
+       "mehrere": false
+      },
+      {
+       "typ": "satz",
+       "text": "Schauen genauso viele Menschen Frauen-Handball wie Männer-Handball? Was denkst du, warum?"
+      }
+     ]
+    },
+    {
+     "titel": "Nikolaus",
+     "kurz": "Am 6. Dezember ist Nikolaustag. Viele Kinder stellen dafür am Abend vorher ihre Stiefel vor die Tür. Der Brauch geht auf den Bischof Nikolaus zurück, der vor langer Zeit gelebt hat.",
+     "themen": [
+      "Kultur & Feiertage",
+      "Geschichte"
+     ],
+     "politisch": false,
+     "fragen": [
+      {
+       "typ": "kreuz",
+       "text": "Auf wen geht der Nikolaustag zurück?",
+       "optionen": [
+        "einen Bischof, der Armen half",
+        "einen König aus dem Norden",
+        "einen reichen Kaufmann aus Rom",
+        "einen Ritter aus dem Mittelalter"
+       ],
+       "mehrere": false
+      },
+      {
+       "typ": "satz",
+       "text": "Welche Bräuche rund um den Nikolaus kennst du – bei dir oder bei anderen?"
+      }
+     ]
+    }
+   ]
   }
  ]
 }
