@@ -10693,6 +10693,154 @@
      ]
     }
    ]
+  },
+  {
+   "datum": "2026-12-06",
+   "wochentag": "Sonntag",
+   "zeit": "19:50",
+   "url": "https://www.zdf.de/video/magazine/logo-154/logo-vom-sonntag-6-dezember-2026-102",
+   "streitfrage": {
+    "text": "Sollten Zoos in Deutschland weiterhin Delfine halten dürfen?",
+    "optionen": [
+     "ja",
+     "nein",
+     "weiß ich noch nicht"
+    ]
+   },
+   "beitraege": [
+    {
+     "titel": "Delfinarium",
+     "kurz": "In einem Delfinarium leben Delfine in großen Becken und werden Besuchern gezeigt. In Deutschland gibt es nur noch sehr wenige davon. Ob man Delfine so halten soll, darüber wird gestritten.",
+     "themen": [
+      "Natur & Wissen",
+      "Gesellschaft & Zusammenleben"
+     ],
+     "politisch": true,
+     "fragen": [
+      {
+       "typ": "kreuz",
+       "text": "Schätz zuerst: Wie viele Delfinarien gibt es in Deutschland noch?",
+       "optionen": [
+        "2",
+        "5",
+        "9",
+        "14"
+       ],
+       "mehrere": false
+      },
+      {
+       "typ": "satz",
+       "text": "Wie geht es einem Delfin im Becken? Was spricht dafür, was dagegen?"
+      }
+     ]
+    },
+    {
+     "titel": "Rechenzentren – einfach erklärt",
+     "kurz": "Rechenzentren sind große Hallen voller Computer. Dort werden Daten gespeichert und verarbeitet, zum Beispiel für Videos, Apps und Künstliche Intelligenz. Sie brauchen sehr viel Strom und müssen gekühlt werden.",
+     "themen": [
+      "Digitales & Medien",
+      "Umwelt, Klima & Energie"
+     ],
+     "politisch": false,
+     "fragen": [
+      {
+       "typ": "kreuz",
+       "text": "Was passiert in einem Rechenzentrum? Kreuze alles Passende an.",
+       "optionen": [
+        "Daten werden gespeichert",
+        "Videos werden bereitgestellt",
+        "KI-Programme laufen",
+        "Internetkabel werden hergestellt"
+       ],
+       "mehrere": true
+      },
+      {
+       "typ": "satz",
+       "text": "Wann nutzt du an einem Tag ein Rechenzentrum, ohne es zu merken?"
+      }
+     ]
+    },
+    {
+     "titel": "Kulturerbe",
+     "kurz": "Die UNESCO sammelt in einer Liste Bräuche und Traditionen aus aller Welt, das immaterielle Kulturerbe. Anfang Dezember wurden neue Einträge aufgenommen, zum Beispiel Baklava und Taekwondo.",
+     "themen": [
+      "Kultur & Feiertage",
+      "Welt & Internationales"
+     ],
+     "politisch": false,
+     "link": "https://www.volksstimme.de/kultur/baklava-tofu-taekwondo-das-neue-immaterielle-kulturerbe-4367766",
+     "fragen": [
+      {
+       "typ": "kreuz",
+       "text": "Was kann immaterielles Kulturerbe sein? Kreuze alles Passende an.",
+       "optionen": [
+        "ein Tanz",
+        "ein Handwerk",
+        "ein Rezept",
+        "ein altes Schloss"
+       ],
+       "mehrere": true
+      },
+      {
+       "typ": "satz",
+       "text": "Welcher Brauch bei dir zu Hause oder im Ort sollte geschützt werden? Warum?"
+      }
+     ]
+    },
+    {
+     "titel": "Breakdance",
+     "kurz": "Breakdance, auch Breaking genannt, ist ein Tanz aus der Hip-Hop-Kultur mit Drehungen, Sprüngen und Figuren auf dem Boden. Bei Wettkämpfen treten Tänzerinnen und Tänzer in sogenannten Battles gegeneinander an.",
+     "themen": [
+      "Sport",
+      "Kultur & Feiertage"
+     ],
+     "politisch": false,
+     "fragen": [
+      {
+       "typ": "kreuz",
+       "text": "Woher kommt Breakdance ursprünglich?",
+       "optionen": [
+        "aus dem Hip-Hop in New York",
+        "aus dem Ballett in Paris",
+        "aus dem Turnen in Russland",
+        "aus dem Volkstanz in Spanien"
+       ],
+       "mehrere": false
+      },
+      {
+       "typ": "satz",
+       "text": "Ist Breakdance für dich eher Sport oder eher Kunst? Begründe."
+      }
+     ]
+    },
+    {
+     "titel": "Harry-Potter-Weihnachtsmarkt",
+     "kurz": "In München gab es auf der Praterinsel einen Weihnachtsmarkt rund um die Welt von Harry Potter. Er war vom 28. November bis 6. Dezember geöffnet, der Eintritt war kostenlos.",
+     "themen": [
+      "Kultur & Feiertage",
+      "Gesellschaft & Zusammenleben"
+     ],
+     "politisch": false,
+     "link": "https://www.muenchen.de/veranstaltungen/freizeit/weihnachtsmarkt-christkindlmarkt/harry-potter-weihnachtsmarkt",
+     "fragen": [
+      {
+       "typ": "kreuz",
+       "text": "Vermute zuerst: Was gibt es auf dem Markt? Dann hör genau hin.",
+       "optionen": [
+        "Fotokulissen",
+        "einen Sprechenden Hut",
+        "Essen zum Thema",
+        "eine Achterbahn"
+       ],
+       "mehrere": true
+      },
+      {
+       "typ": "satz",
+       "text": "Warum zieht ein Weihnachtsmarkt mit Filmthema so viele Menschen an?"
+      }
+     ]
+    }
+   ]
   }
  ]
 }
