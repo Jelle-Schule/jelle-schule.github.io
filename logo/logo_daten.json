@@ -10841,6 +10841,127 @@
      ]
     }
    ]
+  },
+  {
+   "datum": "2026-12-08",
+   "wochentag": "Dienstag",
+   "zeit": "19:50",
+   "url": "https://www.zdf.de/video/magazine/logo-154/logo-vom-dienstag-8-dezember-2026-102",
+   "streitfrage": {
+    "text": "Sollten die Bürgerinnen und Bürger ihren Ministerpräsidenten direkt wählen dürfen?",
+    "optionen": [
+     "ja",
+     "nein",
+     "weiß ich noch nicht"
+    ]
+   },
+   "beitraege": [
+    {
+     "titel": "Ministerpräsidentenwahl in Sachsen-Anhalt",
+     "kurz": "Der Landtag von Sachsen-Anhalt hat am 8. Dezember einen neuen Ministerpräsidenten gewählt. Im ersten Wahlgang bekam niemand genug Stimmen. Im zweiten Wahlgang wurde Ulrich Siegmund von der AfD mit 44 Stimmen gewählt.",
+     "themen": [
+      "Wahlen & Demokratie",
+      "Regierung & Parlament"
+     ],
+     "politisch": true,
+     "link": "https://www.landtag.sachsen-anhalt.de/artikel/ulrich-siegmund-afd-ist-ministerpraesident",
+     "fragen": [
+      {
+       "typ": "kreuz",
+       "text": "Wer wählt in Sachsen-Anhalt den Ministerpräsidenten?",
+       "optionen": [
+        "die Bürgerinnen und Bürger direkt",
+        "die Abgeordneten im Landtag",
+        "der Bundestag in Berlin",
+        "der Bundespräsident"
+       ],
+       "mehrere": false
+      },
+      {
+       "typ": "satz",
+       "text": "Warum musste ein zweites Mal abgestimmt werden?"
+      }
+     ]
+    },
+    {
+     "titel": "logo! erklärt: Warum ist die Wahl historisch?",
+     "kurz": "Zum ersten Mal ist ein Politiker der AfD Ministerpräsident, also Chef einer Landesregierung. Das sorgt in ganz Deutschland für Diskussionen. logo! erklärt, warum die Wahl als historisch gilt.",
+     "themen": [
+      "Wahlen & Demokratie",
+      "Regierung & Parlament"
+     ],
+     "politisch": true,
+     "link": "https://www.zdf.de/video/magazine/logo-154/afd-ministerpraesident-sachsen-anhalt-einfach-erklaert-100",
+     "fragen": [
+      {
+       "typ": "kreuz",
+       "text": "Was ist an dieser Wahl zum ersten Mal passiert?",
+       "optionen": [
+        "Ein AfD-Politiker wurde Ministerpräsident.",
+        "Eine Frau wurde Ministerpräsidentin.",
+        "Es gab mehrere Wahlgänge.",
+        "Alle Bürger durften mit abstimmen."
+       ],
+       "mehrere": false
+      },
+      {
+       "typ": "satz",
+       "text": "Warum freuen sich manche Menschen über die Wahl und andere machen sich Sorgen?"
+      }
+     ]
+    },
+    {
+     "titel": "Lara in Magdeburg",
+     "kurz": "logo!-Reporterin Lara war in Magdeburg, der Hauptstadt von Sachsen-Anhalt. Von dort berichtet sie über die Wahl.",
+     "themen": [
+      "Wahlen & Demokratie",
+      "Gesellschaft & Zusammenleben"
+     ],
+     "politisch": true,
+     "fragen": [
+      {
+       "typ": "kreuz",
+       "text": "Vermute zuerst: Mit wem spricht Lara in Magdeburg? Dann hör genau hin.",
+       "optionen": [
+        "mit Kindern und Jugendlichen",
+        "mit Politikerinnen und Politikern",
+        "mit Menschen auf der Straße",
+        "mit Polizistinnen und Polizisten"
+       ],
+       "mehrere": true
+      },
+      {
+       "typ": "satz",
+       "text": "Was würdest du den neuen Ministerpräsidenten fragen, wenn du dort wohnen würdest?"
+      }
+     ]
+    },
+    {
+     "titel": "Fahrradrekord",
+     "kurz": "In diesem Beitrag geht es um einen neuen Rekord mit dem Fahrrad. Was genau geschafft wurde, erfährst du in der Sendung.",
+     "themen": [
+      "Sport"
+     ],
+     "politisch": false,
+     "fragen": [
+      {
+       "typ": "kreuz",
+       "text": "Vermute zuerst: Um welche Art Rekord geht es? Dann hör genau hin.",
+       "optionen": [
+        "die längste Strecke",
+        "die höchste Geschwindigkeit",
+        "die meisten Menschen gleichzeitig",
+        "das größte Fahrrad"
+       ],
+       "mehrere": false
+      },
+      {
+       "typ": "satz",
+       "text": "Warum versuchen Menschen, solche Rekorde aufzustellen? Was treibt sie an?"
+      }
+     ]
+    }
+   ]
   }
  ]
 }
