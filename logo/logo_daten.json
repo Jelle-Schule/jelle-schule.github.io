@@ -10843,6 +10843,152 @@
    ]
   },
   {
+   "datum": "2026-12-07",
+   "wochentag": "Montag",
+   "zeit": "19:50",
+   "url": "https://www.zdf.de/video/magazine/logo-154/logo-vom-montag-7-dezember-2026-102",
+   "streitfrage": {
+    "text": "Sollten Bier und Wein auch erst ab 18 Jahren erlaubt sein?",
+    "optionen": [
+     "ja",
+     "nein",
+     "weiß ich noch nicht"
+    ]
+   },
+   "beitraege": [
+    {
+     "titel": "Unfälle mit E-Scootern",
+     "kurz": "Bei Unfällen mit E-Scootern sterben immer wieder Menschen. logo! zeigt, welche Regeln für E-Scooter gelten und wie man sicher fährt.",
+     "themen": [
+      "Verkehr & Mobilität"
+     ],
+     "politisch": false,
+     "link": "https://www.logo.de/e-roller-regeln-100.html",
+     "fragen": [
+      {
+       "typ": "kreuz",
+       "text": "Ab welchem Alter darf man in Deutschland E-Scooter fahren?",
+       "optionen": [
+        "ab 12 Jahren",
+        "ab 14 Jahren",
+        "ab 16 Jahren",
+        "ab 18 Jahren"
+       ],
+       "mehrere": false
+      },
+      {
+       "typ": "satz",
+       "text": "Was würdest du tun, damit du mit dem E-Scooter sicher fährst?"
+      }
+     ]
+    },
+    {
+     "titel": "logo! erklärt: Alkohol bei Kindern und Jugendlichen",
+     "kurz": "Im Jahr 2025 mussten mehr Kinder und Jugendliche wegen zu viel Alkohol im Krankenhaus behandelt werden als im Jahr davor. logo! erklärt, warum Alkohol für junge Menschen gefährlich ist.",
+     "themen": [
+      "Gesundheit & Ernährung",
+      "Gesellschaft & Zusammenleben"
+     ],
+     "politisch": true,
+     "link": "https://www.logo.de/alkohol-konsum-kinder-jugendliche-100.html",
+     "fragen": [
+      {
+       "typ": "kreuz",
+       "text": "Schätz zuerst: Wie viele 10- bis 19-Jährige kamen 2025 mit Alkoholvergiftung ins Krankenhaus?",
+       "optionen": [
+        "rund 900",
+        "rund 9.400",
+        "rund 40.000",
+        "rund 94.000"
+       ],
+       "mehrere": false
+      },
+      {
+       "typ": "satz",
+       "text": "Warum ist Alkohol für Kinder gefährlicher als für Erwachsene?"
+      }
+     ]
+    },
+    {
+     "titel": "Die Jahresmusikcharts 2026",
+     "kurz": "Die Musikcharts des Jahres 2026 stehen fest. Darin sind zum Beispiel Lieder von Taylor Swift, Zara Larsson und Raye.",
+     "themen": [
+      "Kultur & Feiertage",
+      "Digitales & Medien"
+     ],
+     "politisch": false,
+     "link": "https://www.logo.de/jahres-musik-charts-2026-100.html",
+     "fragen": [
+      {
+       "typ": "kreuz",
+       "text": "Vermute zuerst: Wodurch kommt ein Lied heute vor allem in die Charts?",
+       "optionen": [
+        "durch Streams im Internet",
+        "durch CD-Verkäufe im Laden",
+        "durch Wünsche im Radio",
+        "durch Konzertkarten"
+       ],
+       "mehrere": false
+      },
+      {
+       "typ": "satz",
+       "text": "Welches Lied war 2026 dein Lieblingslied – und warum?"
+      }
+     ]
+    },
+    {
+     "titel": "Honig",
+     "kurz": "In der Sendung geht es um Honig und um die Bienen, die ihn herstellen.",
+     "themen": [
+      "Natur & Wissen"
+     ],
+     "politisch": false,
+     "fragen": [
+      {
+       "typ": "kreuz",
+       "text": "Vermute zuerst: Woraus machen Bienen Honig? Dann hör genau hin.",
+       "optionen": [
+        "aus Nektar von Blüten",
+        "aus Blütenblättern",
+        "aus Baumharz",
+        "aus Regenwasser"
+       ],
+       "mehrere": false
+      },
+      {
+       "typ": "satz",
+       "text": "Was würde passieren, wenn es keine Bienen mehr gäbe?"
+      }
+     ]
+    },
+    {
+     "titel": "Besuch bei der Handball-EM der Frauen",
+     "kurz": "logo! war zu Besuch bei der Handball-Europameisterschaft der Frauen.",
+     "themen": [
+      "Sport"
+     ],
+     "politisch": false,
+     "fragen": [
+      {
+       "typ": "kreuz",
+       "text": "Wie viele Spielerinnen pro Team sind beim Handball gleichzeitig auf dem Feld?",
+       "optionen": [
+        "5",
+        "6",
+        "7",
+        "11"
+       ],
+       "mehrere": false
+      },
+      {
+       "typ": "satz",
+       "text": "Warum bekommt Frauensport oft weniger Aufmerksamkeit als Männersport?"
+      }
+     ]
+    }
+   ]
+  },
+  {
    "datum": "2026-12-08",
    "wochentag": "Dienstag",
    "zeit": "19:50",
@@ -10958,6 +11104,127 @@
       {
        "typ": "satz",
        "text": "Warum versuchen Menschen, solche Rekorde aufzustellen? Was treibt sie an?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "datum": "2026-12-09",
+   "wochentag": "Mittwoch",
+   "zeit": "19:50",
+   "url": "https://www.zdf.de/video/magazine/logo-154/logo-vom-mittwoch-9-dezember-2026-102",
+   "streitfrage": {
+    "text": "Sollten Jugendliche schon ab 14 Jahren den Landtag mitwählen dürfen?",
+    "optionen": [
+     "ja",
+     "nein",
+     "weiß ich noch nicht"
+    ]
+   },
+   "beitraege": [
+    {
+     "titel": "Rückblick: Ministerpräsidentenwahl in Sachsen-Anhalt",
+     "kurz": "Am 8. Dezember hat der Landtag von Sachsen-Anhalt Ulrich Siegmund von der AfD zum Ministerpräsidenten gewählt. Das ist das erste Mal in Deutschland. In mehreren Städten haben Menschen dagegen demonstriert.",
+     "themen": [
+      "Wahlen & Demokratie",
+      "Regierung & Parlament",
+      "Protest & Beteiligung"
+     ],
+     "politisch": true,
+     "link": "https://www.logo.de/ministerpraesidentenwahl-sachsen-anhalt-100.html",
+     "fragen": [
+      {
+       "typ": "kreuz",
+       "text": "Wie viele Stimmen braucht man im Landtag, um Ministerpräsident zu werden?",
+       "optionen": [
+        "mehr als die Hälfte aller Abgeordneten",
+        "die meisten Stimmen aller Kandidaten",
+        "die Stimmen aller Abgeordneten",
+        "ein Drittel aller Abgeordneten"
+       ],
+       "mehrere": false
+      },
+      {
+       "typ": "satz",
+       "text": "Hör genau hin: Wer freut sich über die Wahl, und wer protestiert?"
+      }
+     ]
+    },
+    {
+     "titel": "Eure Fragen zur Wahl",
+     "kurz": "Viele Kinder haben Fragen zur Wahl in Sachsen-Anhalt gestellt. Eine Politik-Expertin beantwortet sie, zum Beispiel: Was ändert sich jetzt für Kinder?",
+     "themen": [
+      "Wahlen & Demokratie",
+      "Regierung & Parlament"
+     ],
+     "politisch": true,
+     "link": "https://www.logo.de/fragen-antworten-ministerpraesident-sachsen-anhalt-100.html",
+     "fragen": [
+      {
+       "typ": "kreuz",
+       "text": "Vermute zuerst: Kann die AfD jetzt allein Gesetze beschließen? Dann hör genau hin.",
+       "optionen": [
+        "Ja, sie kann alle Gesetze allein beschließen.",
+        "Nein, sie braucht eine Mehrheit im Landtag.",
+        "Nur Gesetze für Schulen kann sie allein beschließen.",
+        "Das entscheidet allein der Ministerpräsident."
+       ],
+       "mehrere": false
+      },
+      {
+       "typ": "satz",
+       "text": "Welche Frage zur Wahl hättest du der Expertin gestellt?"
+      }
+     ]
+    },
+    {
+     "titel": "logo! erklärt: Das kann der Ministerpräsident bestimmen",
+     "kurz": "logo! erklärt, welche Aufgaben ein Ministerpräsident hat und was er in seinem Bundesland bestimmen kann.",
+     "themen": [
+      "Regierung & Parlament"
+     ],
+     "politisch": true,
+     "fragen": [
+      {
+       "typ": "kreuz",
+       "text": "Wofür sind die Bundesländer zuständig? Kreuze an.",
+       "optionen": [
+        "Schulen",
+        "Polizei",
+        "Bundeswehr",
+        "Euro-Geld"
+       ],
+       "mehrere": true
+      },
+      {
+       "typ": "satz",
+       "text": "Was könnte sich an deiner Schule ändern, wenn ein Land neu regiert wird?"
+      }
+     ]
+    },
+    {
+     "titel": "Hörspiel-Adventskalender",
+     "kurz": "In der Adventszeit gibt es bei logo! einen Hörspiel-Adventskalender.",
+     "themen": [
+      "Kultur & Feiertage"
+     ],
+     "politisch": false,
+     "fragen": [
+      {
+       "typ": "kreuz",
+       "text": "Was gehört zu einem Hörspiel? Kreuze an.",
+       "optionen": [
+        "Stimmen",
+        "Geräusche",
+        "Musik",
+        "bewegte Bilder"
+       ],
+       "mehrere": true
+      },
+      {
+       "typ": "satz",
+       "text": "Was glaubst du, wie die Geschichte weitergeht?"
       }
      ]
     }
