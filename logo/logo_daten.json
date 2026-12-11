@@ -11229,6 +11229,153 @@
      ]
     }
    ]
+  },
+  {
+   "datum": "2026-12-10",
+   "wochentag": "Donnerstag",
+   "zeit": "19:50",
+   "url": "https://www.zdf.de/video/magazine/logo-154/logo-vom-donnerstag-10-dezember-2026-102",
+   "streitfrage": {
+    "text": "Sollte jeder Erwachsene automatisch Organspender sein, wenn er nicht widerspricht?",
+    "optionen": [
+     "ja",
+     "nein",
+     "weiß ich noch nicht"
+    ]
+   },
+   "beitraege": [
+    {
+     "titel": "Neue Regelung zur Organspende",
+     "kurz": "Der Bundestag hat eine neue Regel beschlossen: Wer erwachsen ist und nicht widerspricht, gilt künftig als Organspender. Bisher musste man ausdrücklich zustimmen. Die Regel soll voraussichtlich ab 2030 gelten.",
+     "themen": [
+      "Gesundheit & Ernährung",
+      "Regierung & Parlament"
+     ],
+     "politisch": true,
+     "link": "https://www.logo.de/organspende-widerspruchsloesung-104.html",
+     "fragen": [
+      {
+       "typ": "kreuz",
+       "text": "Was ändert sich mit der neuen Regel für Erwachsene?",
+       "optionen": [
+        "Sie sind Spender, außer sie widersprechen",
+        "Sie müssen sich zuerst als Spender anmelden",
+        "Ihre Familie entscheidet immer allein",
+        "Organspende ist nur noch für Kranke erlaubt"
+       ],
+       "mehrere": false
+      },
+      {
+       "typ": "satz",
+       "text": "Warum wollen viele Politiker diese neue Regel? Hör genau hin."
+      }
+     ]
+    },
+    {
+     "titel": "logo! erklärt: Baller-Liquids",
+     "kurz": "Baller-Liquids sind verbotene Flüssigkeiten für E-Zigaretten (Vapes). In ihnen steckt eine gefährliche Droge aus dem Labor. Sie können süchtig machen und sehr krank machen.",
+     "themen": [
+      "Gesundheit & Ernährung",
+      "Gewalt & Sicherheit"
+     ],
+     "politisch": false,
+     "link": "https://www.logo.de/warum-baller-liquids-gefaehrlich-sind-einfach-erklaert-100.html",
+     "fragen": [
+      {
+       "typ": "kreuz",
+       "text": "Was kann bei Baller-Liquids im Körper passieren? Mehrere Antworten möglich.",
+       "optionen": [
+        "Herzrasen",
+        "Krämpfe",
+        "Atemprobleme",
+        "man wird schnell süchtig"
+       ],
+       "mehrere": true
+      },
+      {
+       "typ": "satz",
+       "text": "Was würdest du tun, wenn dir jemand so eine Vape anbietet?"
+      }
+     ]
+    },
+    {
+     "titel": "Asteroiden-Abwehr",
+     "kurz": "Forscherinnen und Forscher wollen die Erde vor gefährlichen Asteroiden aus dem Weltall schützen. Dafür testen sie, wie man einen Asteroiden von seiner Bahn ablenken kann.",
+     "themen": [
+      "Natur & Wissen"
+     ],
+     "politisch": false,
+     "fragen": [
+      {
+       "typ": "kreuz",
+       "text": "Vermute zuerst: Wie könnte man einen Asteroiden ablenken? Dann hör genau hin.",
+       "optionen": [
+        "eine Raumsonde gegen ihn prallen lassen",
+        "ihn mit Lasern schmelzen",
+        "ihn mit einem Netz einfangen",
+        "ihn mit Raketen wegschieben"
+       ],
+       "mehrere": false
+      },
+      {
+       "typ": "satz",
+       "text": "Warum ist es wichtig, Asteroiden schon früh zu entdecken?"
+      }
+     ]
+    },
+    {
+     "titel": "Mädchen-Fußball-Camp in Brasilien",
+     "kurz": "In Brasilien gibt es ein Fußball-Camp nur für Mädchen. logo! zeigt, wie die Mädchen dort trainieren.",
+     "themen": [
+      "Sport",
+      "Welt & Internationales",
+      "Gesellschaft & Zusammenleben"
+     ],
+     "politisch": false,
+     "fragen": [
+      {
+       "typ": "kreuz",
+       "text": "Vermute zuerst: Warum gibt es ein Camp nur für Mädchen? Dann hör genau hin.",
+       "optionen": [
+        "Mädchen haben oft weniger Chancen im Fußball",
+        "Jungen dürfen dort keinen Fußball spielen",
+        "Mädchen sollen Profis werden müssen",
+        "Das Camp ist billiger als andere"
+       ],
+       "mehrere": false
+      },
+      {
+       "typ": "satz",
+       "text": "Wie geht es den Mädchen beim Training? Was ist ihnen wichtig?"
+      }
+     ]
+    },
+    {
+     "titel": "Bisons im Matsch",
+     "kurz": "Zum Schluss zeigt logo! Bisons, die sich im Matsch wälzen.",
+     "themen": [
+      "Natur & Wissen"
+     ],
+     "politisch": false,
+     "fragen": [
+      {
+       "typ": "kreuz",
+       "text": "Schätz zuerst: Warum wälzen sich Tiere wie Bisons gerne im Matsch?",
+       "optionen": [
+        "zum Schutz vor Insekten",
+        "zum Abkühlen",
+        "um Fell und Haut zu pflegen",
+        "um sich zu verstecken"
+       ],
+       "mehrere": true
+      },
+      {
+       "typ": "wort",
+       "text": "Schreib ein Wort auf, das du in der Sendung nicht kanntest."
+      }
+     ]
+    }
+   ]
   }
  ]
 }
