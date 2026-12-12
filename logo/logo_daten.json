@@ -11376,6 +11376,148 @@
      ]
     }
    ]
+  },
+  {
+   "datum": "2026-12-11",
+   "wochentag": "Freitag",
+   "zeit": "19:25",
+   "url": "https://www.zdf.de/video/magazine/logo-154/logo-vom-freitag-11-dezember-2026-102",
+   "streitfrage": {
+    "text": "Sollte ein Regierungschef nur eine begrenzte Zahl von Jahren regieren dürfen?",
+    "optionen": [
+     "ja",
+     "nein",
+     "weiß ich noch nicht"
+    ]
+   },
+   "beitraege": [
+    {
+     "titel": "Neuer Ministerpräsident in Israel",
+     "kurz": "In Israel gibt es einen neuen Regierungschef: Gadi Eisenkot, früher Chef der Armee. Er löst Benjamin Netanjahu ab, der sehr lange regiert hat.",
+     "themen": [
+      "Welt & Internationales",
+      "Regierung & Parlament"
+     ],
+     "politisch": true,
+     "fragen": [
+      {
+       "typ": "kreuz",
+       "text": "Was ist die wichtigste Neuigkeit aus Israel?",
+       "optionen": [
+        "Ein früherer Armeechef wird Regierungschef",
+        "Netanjahu bleibt weiter Regierungschef",
+        "Israel wählt bald ein neues Parlament",
+        "Der Präsident übernimmt die Regierung"
+       ],
+       "mehrere": false
+      },
+      {
+       "typ": "satz",
+       "text": "Wen betrifft ein Regierungswechsel? Was könnte sich für die Menschen ändern?"
+      }
+     ]
+    },
+    {
+     "titel": "logo! erklärt: UNICEF",
+     "kurz": "UNICEF ist das Kinderhilfswerk der Vereinten Nationen. Es wurde 1946 nach dem Zweiten Weltkrieg gegründet und hilft heute Kindern in über 190 Ländern, zum Beispiel mit Impfungen, Essen und Schule.",
+     "themen": [
+      "Welt & Internationales",
+      "Gesellschaft & Zusammenleben"
+     ],
+     "politisch": false,
+     "fragen": [
+      {
+       "typ": "kreuz",
+       "text": "Schätz zuerst: Wie alt wird UNICEF in diesem Jahr?",
+       "optionen": [
+        "20 Jahre",
+        "50 Jahre",
+        "80 Jahre",
+        "120 Jahre"
+       ],
+       "mehrere": false
+      },
+      {
+       "typ": "satz",
+       "text": "Warum wurde UNICEF nach dem Zweiten Weltkrieg gegründet?"
+      }
+     ]
+    },
+    {
+     "titel": "Schachweltmeister",
+     "kurz": "In Genf haben Jawochir Sindarow aus Usbekistan und Titelverteidiger Gukesh Dommaraju aus Indien um den Titel des Schachweltmeisters gespielt. Sindarow ist erst 21 Jahre alt.",
+     "themen": [
+      "Sport"
+     ],
+     "politisch": false,
+     "fragen": [
+      {
+       "typ": "kreuz",
+       "text": "Vermute zuerst: Wer ist der neue Schachweltmeister? Dann hör genau hin.",
+       "optionen": [
+        "Jawochir Sindarow aus Usbekistan",
+        "Gukesh Dommaraju aus Indien"
+       ],
+       "mehrere": false
+      },
+      {
+       "typ": "satz",
+       "text": "Was braucht man, um im Schach so gut zu werden? Was meinst du?"
+      }
+     ]
+    },
+    {
+     "titel": "Auslosung zur Fußball-WM 2027",
+     "kurz": "In Rio de Janeiro wurden die Gruppen für die Fußball-WM der Frauen 2027 in Brasilien ausgelost. 32 Mannschaften sind dabei, auch Deutschland.",
+     "themen": [
+      "Sport"
+     ],
+     "politisch": false,
+     "fragen": [
+      {
+       "typ": "kreuz",
+       "text": "Schätz zuerst: Wie viele Mannschaften spielen bei der Frauen-WM 2027?",
+       "optionen": [
+        "16",
+        "24",
+        "32",
+        "48"
+       ],
+       "mehrere": false
+      },
+      {
+       "typ": "wort",
+       "text": "Gegen welche Länder spielt Deutschland in der Gruppe? Schreib sie auf."
+      }
+     ]
+    },
+    {
+     "titel": "Jaguar-Schutzgebiet",
+     "kurz": "Es geht um ein Schutzgebiet für Jaguare. Dort sollen die großen Raubkatzen und ihr Lebensraum geschützt werden.",
+     "themen": [
+      "Natur & Wissen",
+      "Umwelt, Klima & Energie"
+     ],
+     "politisch": false,
+     "fragen": [
+      {
+       "typ": "kreuz",
+       "text": "Vermute zuerst: Was bedroht Jaguare? Dann hör genau hin.",
+       "optionen": [
+        "Wälder werden abgeholzt",
+        "Wilderer jagen sie",
+        "Sie finden zu wenig Beute",
+        "Straßen zerschneiden ihr Gebiet"
+       ],
+       "mehrere": true
+      },
+      {
+       "typ": "satz",
+       "text": "Was passiert mit den Jaguaren, wenn ihr Wald geschützt wird?"
+      }
+     ]
+    }
+   ]
   }
  ]
 }
