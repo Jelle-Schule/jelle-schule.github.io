@@ -11518,6 +11518,153 @@
      ]
     }
    ]
+  },
+  {
+   "datum": "2026-12-12",
+   "wochentag": "Samstag",
+   "zeit": "19:50",
+   "url": "https://www.zdf.de/video/magazine/logo-154/logo-vom-samstag-12-dezember-2026-102",
+   "streitfrage": {
+    "text": "Sollten an Schulen auch Feste anderer Religionen gefeiert werden?",
+    "optionen": [
+     "ja",
+     "nein",
+     "weiß ich noch nicht"
+    ]
+   },
+   "beitraege": [
+    {
+     "titel": "Sprengstofffabrik explodiert",
+     "kurz": "In Serbien, in der Nähe der Hauptstadt Belgrad, ist in der Nacht eine Fabrik für Sprengstoff explodiert. Viele Menschen wurden verletzt, Tausende mussten ihre Häuser verlassen.",
+     "themen": [
+      "Welt & Internationales",
+      "Gewalt & Sicherheit"
+     ],
+     "politisch": false,
+     "link": "https://www.zdfheute.de/politik/ausland/serbien-sprengstofffabrik-explosionen-100.html",
+     "fragen": [
+      {
+       "typ": "kreuz",
+       "text": "Was mussten die Menschen im Dorf neben der Fabrik tun?",
+       "optionen": [
+        "Ihre Häuser verlassen",
+        "Wasser in Flaschen abfüllen",
+        "Strom und Gas abstellen"
+       ],
+       "mehrere": false
+      },
+      {
+       "typ": "satz",
+       "text": "Warum sollten Menschen in der Nähe wegen des Rauchs drinnen bleiben?"
+      }
+     ]
+    },
+    {
+     "titel": "logo! erklärt: Winterjacke im Auto?",
+     "kurz": "Mit dicker Winterjacke im Auto anschnallen ist gefährlich. Der Gurt liegt dann nicht eng am Körper und kann bei einem Unfall schlimme Verletzungen machen.",
+     "themen": [
+      "Verkehr & Mobilität",
+      "Gesundheit & Ernährung"
+     ],
+     "politisch": false,
+     "link": "https://www.adac.de/verkehr/verkehrssicherheit/wetter/winterjacke-auto/",
+     "fragen": [
+      {
+       "typ": "kreuz",
+       "text": "Vermute zuerst: Warum ist eine dicke Jacke unter dem Gurt gefährlich?",
+       "optionen": [
+        "Der Gurt sitzt zu locker",
+        "Die Jacke kann reißen",
+        "Man schwitzt beim Fahren",
+        "Der Gurt geht schwer zu"
+       ],
+       "mehrere": false
+      },
+      {
+       "typ": "satz",
+       "text": "Was kannst du tun, damit dir im Auto trotzdem nicht kalt ist?"
+      }
+     ]
+    },
+    {
+     "titel": "Chanukka an Schulen",
+     "kurz": "Chanukka ist das jüdische Lichterfest. Acht Abende lang wird jeden Abend eine Kerze mehr angezündet. Der Beitrag zeigt, wie Chanukka an Schulen gefeiert wird.",
+     "themen": [
+      "Kultur & Feiertage",
+      "Gesellschaft & Zusammenleben"
+     ],
+     "politisch": true,
+     "fragen": [
+      {
+       "typ": "kreuz",
+       "text": "Wie viele Abende dauert das Lichterfest Chanukka?",
+       "optionen": [
+        "vier",
+        "sechs",
+        "acht",
+        "zwölf"
+       ],
+       "mehrere": false
+      },
+      {
+       "typ": "satz",
+       "text": "Was kann eine Klasse lernen, wenn sie Feste anderer Religionen kennenlernt?"
+      }
+     ]
+    },
+    {
+     "titel": "Oktopusse in Plastikflaschen",
+     "kurz": "Vor der Küste von Brasilien leben winzige Kraken in Plastikflaschen und Dosen. Ihre natürlichen Verstecke, leere Schneckenhäuser, werden seltener. Forschende machen sich Sorgen um die Tiere.",
+     "themen": [
+      "Natur & Wissen",
+      "Umwelt, Klima & Energie"
+     ],
+     "politisch": false,
+     "link": "https://www.scinexx.de/news/biowissen/oktopusse-leben-wegen-umweltverschmutzung-in-dosen-und-flaschen/",
+     "fragen": [
+      {
+       "typ": "kreuz",
+       "text": "Was nutzen die kleinen Kraken eigentlich als Versteck?",
+       "optionen": [
+        "Leere Schneckenhäuser",
+        "Löcher im Sand",
+        "Dichte Algenwälder",
+        "Spalten in Korallen"
+       ],
+       "mehrere": false
+      },
+      {
+       "typ": "satz",
+       "text": "Warum könnte Müll als Zuhause für die Kraken gefährlich sein?"
+      }
+     ]
+    },
+    {
+     "titel": "Eiskunstlauf: Grand-Prix-Finale",
+     "kurz": "In China fand das Grand-Prix-Finale im Eiskunstlauf statt. Dort treten die besten Läuferinnen und Läufer der Saison an, auch Paare aus Deutschland.",
+     "themen": [
+      "Sport"
+     ],
+     "politisch": false,
+     "fragen": [
+      {
+       "typ": "kreuz",
+       "text": "Schätz zuerst: Welchen Platz erreicht das deutsche Paar Hase und Volodin?",
+       "optionen": [
+        "Platz 1",
+        "Platz 2",
+        "Platz 3",
+        "Platz 4"
+       ],
+       "mehrere": false
+      },
+      {
+       "typ": "satz",
+       "text": "Was müssen Eiskunstläufer können, um ganz vorne zu landen?"
+      }
+     ]
+    }
+   ]
   }
  ]
 }
