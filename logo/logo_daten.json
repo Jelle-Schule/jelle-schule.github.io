@@ -11665,6 +11665,332 @@
      ]
     }
    ]
+  },
+  {
+   "datum": "2026-12-13",
+   "wochentag": "Sonntag",
+   "zeit": "19:50",
+   "url": "https://www.zdf.de/video/magazine/logo-154/logo-vom-sonntag-13-dezember-2026-102",
+   "streitfrage": {
+    "text": "Sollte jedes Geschäft einen Eingang ohne Stufen haben müssen?",
+    "optionen": [
+     "ja",
+     "nein",
+     "weiß ich noch nicht"
+    ]
+   },
+   "beitraege": [
+    {
+     "titel": "Mädchen mit Sehbehinderung",
+     "kurz": "Der Beitrag stellt ein Mädchen mit einer Sehbehinderung vor. Menschen mit Behinderung stoßen im Alltag noch oft auf Hindernisse.",
+     "themen": [
+      "Gesellschaft & Zusammenleben"
+     ],
+     "politisch": false,
+     "link": "https://www.logo.de/tag-der-menschen-mit-behinderung-100.html",
+     "fragen": [
+      {
+       "typ": "kreuz",
+       "text": "Vermute zuerst: Was hilft dem Mädchen im Alltag? Dann schau genau hin.",
+       "optionen": [
+        "Andere Menschen",
+        "Technik, zum Beispiel Apps",
+        "Große Schrift",
+        "Ein langer Stock"
+       ],
+       "mehrere": true
+      },
+      {
+       "typ": "satz",
+       "text": "Wo gibt es an deiner Schule Hindernisse für Menschen, die schlecht sehen?"
+      }
+     ]
+    },
+    {
+     "titel": "logo! erklärt: Behindertenrechtskonvention",
+     "kurz": "Die Behindertenrechtskonvention ist ein Vertrag zwischen vielen Ländern. Er soll dafür sorgen, dass Menschen mit Behinderung die gleichen Rechte haben und überall mitmachen können.",
+     "themen": [
+      "Gesellschaft & Zusammenleben",
+      "Regierung & Parlament"
+     ],
+     "politisch": true,
+     "link": "https://www.logo.de/behindertenrechtskonvention-einfach-erklaert-100.html",
+     "fragen": [
+      {
+       "typ": "kreuz",
+       "text": "Was ist das wichtigste Ziel dieses Vertrags?",
+       "optionen": [
+        "Mehr Geld für Krankenhäuser",
+        "Eigene Schulen für Menschen mit Behinderung",
+        "Gleiche Rechte für Menschen mit Behinderung",
+        "Bessere Medikamente für alle Länder"
+       ],
+       "mehrere": false
+      },
+      {
+       "typ": "satz",
+       "text": "Warum gibt es trotz des Vertrags noch viele Hindernisse im Alltag?"
+      }
+     ]
+    },
+    {
+     "titel": "Tiger geschnappt",
+     "kurz": "In Indien ist ein Tiger aus einer Rettungsstation in einem Zoo entkommen. Nach acht Tagen Suche wurde er betäubt und lebend eingefangen.",
+     "themen": [
+      "Natur & Wissen",
+      "Welt & Internationales"
+     ],
+     "politisch": false,
+     "link": "https://de.euronews.com/2026/12/13/tamil-nadu-entflohener-tiger-nach-achttagiger-suche-lebend-gefasst",
+     "fragen": [
+      {
+       "typ": "kreuz",
+       "text": "Vermute zuerst: Womit haben die Helfer nach dem Tiger gesucht?",
+       "optionen": [
+        "Mit Drohnen",
+        "Mit Spürhunden",
+        "Mit Elefanten",
+        "Mit Hubschraubern"
+       ],
+       "mehrere": true
+      },
+      {
+       "typ": "satz",
+       "text": "Was hat die Suche für die Menschen in der Nähe bedeutet?"
+      }
+     ]
+    },
+    {
+     "titel": "Ballonhaus nachgebaut",
+     "kurz": "In Kalifornien in den USA ist ein Haus an sehr vielen Ballons in die Luft gestiegen – wie im Film „Oben“. Das Team wollte damit einen Weltrekord schaffen.",
+     "themen": [
+      "Kultur & Feiertage",
+      "Natur & Wissen"
+     ],
+     "politisch": false,
+     "link": "https://www.zdfheute.de/video/panorama-ballon-haus-video-100.html",
+     "fragen": [
+      {
+       "typ": "kreuz",
+       "text": "Schätz zuerst: Wie viele Ballons haben das Haus getragen?",
+       "optionen": [
+        "rund 60",
+        "rund 600",
+        "rund 6.000",
+        "rund 60.000"
+       ],
+       "mehrere": false
+      },
+      {
+       "typ": "satz",
+       "text": "Warum können Ballons mit Helium ein ganzes Haus hochheben?"
+      }
+     ]
+    },
+    {
+     "titel": "Bea gestaltet Miniatur-Weihnachtswelt",
+     "kurz": "Bea baut eine Weihnachtswelt im Kleinformat. Der Beitrag zeigt, wie so eine Miniatur-Landschaft aussieht.",
+     "themen": [
+      "Kultur & Feiertage"
+     ],
+     "politisch": false,
+     "fragen": [
+      {
+       "typ": "kreuz",
+       "text": "Vermute zuerst: Was ist bei so kleinen Welten am schwierigsten?",
+       "optionen": [
+        "Die winzigen Teile bauen",
+        "Genug Geduld haben",
+        "Passende Ideen finden",
+        "Genug Platz haben"
+       ],
+       "mehrere": false
+      },
+      {
+       "typ": "wort",
+       "text": "Welche Dinge entdeckst du in der Weihnachtswelt? Schreib zwei auf."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "datum": "2026-12-14",
+   "wochentag": "Montag",
+   "zeit": "19:50",
+   "url": "https://www.zdf.de/video/magazine/logo-154/logo-vom-montag-14-dezember-2026-102",
+   "streitfrage": {
+    "text": "Sollte die Musterung auch für Frauen Pflicht sein?",
+    "optionen": [
+     "ja",
+     "nein",
+     "weiß ich noch nicht"
+    ]
+   },
+   "beitraege": [
+    {
+     "titel": "Start der G20 in den USA",
+     "kurz": "In Miami in den USA treffen sich die Chefs wichtiger Länder zum G20-Gipfel. Sie reden zwei Tage lang zum Beispiel über Wirtschaft und Energie. Für Deutschland ist Bundeskanzler Merz dabei.",
+     "themen": [
+      "Welt & Internationales",
+      "Regierung & Parlament",
+      "Wirtschaft & Preise"
+     ],
+     "politisch": true,
+     "link": "https://www.bundesregierung.de/breg-de/aktuelles/g20-gipfel-miami-2026-2464756",
+     "fragen": [
+      {
+       "typ": "kreuz",
+       "text": "Wer gehört zur G20?",
+       "optionen": [
+        "Alle Länder der Welt",
+        "Nur die Länder in Europa",
+        "Große Wirtschaftsländer und die EU",
+        "Die Länder mit den meisten Menschen"
+       ],
+       "mehrere": false
+      },
+      {
+       "typ": "satz",
+       "text": "Warum ist es wichtig, dass Länder miteinander reden, auch wenn sie streiten?"
+      }
+     ]
+    },
+    {
+     "titel": "logo! erklärt: Musterung",
+     "kurz": "Die Musterung gehört zum neuen Wehrdienst bei der Bundeswehr. Für Männer ab dem Geburtsjahr 2008 ist sie Pflicht. Der Wehrdienst selbst ist freiwillig.",
+     "themen": [
+      "Regierung & Parlament",
+      "Gewalt & Sicherheit"
+     ],
+     "politisch": true,
+     "link": "https://www.zdf.de/video/magazine/logo-154/musterung-einfach-erklaert-100",
+     "fragen": [
+      {
+       "typ": "kreuz",
+       "text": "Was passiert bei einer Musterung?",
+       "optionen": [
+        "Man lernt, wie man Soldat ist",
+        "Man unterschreibt für den Wehrdienst",
+        "Es wird geprüft, ob man geeignet ist",
+        "Man bekommt seine Uniform"
+       ],
+       "mehrere": false
+      },
+      {
+       "typ": "satz",
+       "text": "Wen betrifft die Musterung? Wie könnte es den jungen Leuten damit gehen?"
+      }
+     ]
+    },
+    {
+     "titel": "Sport für Kinder mit Krebs",
+     "kurz": "Krebs ist eine schwere Krankheit. Die Behandlung ist anstrengend. Bewegung und Sport können kranken Kindern helfen, wieder Kraft zu bekommen und den Alltag in der Klinik besser zu schaffen.",
+     "themen": [
+      "Gesundheit & Ernährung",
+      "Sport"
+     ],
+     "politisch": false,
+     "link": "https://www.krebshilfe.de/netzwerk-activeoncokids/",
+     "fragen": [
+      {
+       "typ": "kreuz",
+       "text": "Wobei kann Sport Kindern mit Krebs helfen?",
+       "optionen": [
+        "Mehr Kraft und Ausdauer",
+        "Abwechslung in der Klinik",
+        "Besseres Gleichgewicht",
+        "Er ersetzt die Medikamente"
+       ],
+       "mehrere": true
+      },
+      {
+       "typ": "satz",
+       "text": "Was tut den Kindern beim Sport gut? Achte darauf, was sie erzählen."
+      }
+     ]
+    },
+    {
+     "titel": "Krampuslauf",
+     "kurz": "Krampusse sind gruselige Gestalten mit Fell, Hörnern und geschnitzten Masken. Nach altem Brauch begleiten sie den Nikolaus. Im Advent ziehen sie durch die Straßen, zum Beispiel in München.",
+     "themen": [
+      "Kultur & Feiertage"
+     ],
+     "politisch": false,
+     "link": "https://www.muenchen.de/veranstaltungen/weihnachten/krampuslauf-2026",
+     "fragen": [
+      {
+       "typ": "kreuz",
+       "text": "Schätz zuerst: Wie viel kann eine geschnitzte Krampus-Maske wiegen?",
+       "optionen": [
+        "rund 1 Kilo",
+        "rund 3 Kilo",
+        "rund 10 Kilo",
+        "rund 30 Kilo"
+       ],
+       "mehrere": false
+      },
+      {
+       "typ": "satz",
+       "text": "Manche lieben den Krampuslauf, manche haben Angst. Wie geht es dir damit?"
+      }
+     ]
+    },
+    {
+     "titel": "Marathon in der Antarktis",
+     "kurz": "In der Antarktis gibt es jedes Jahr einen Marathon durch Schnee und Eis. Die Läuferinnen und Läufer müssen über 42 Kilometer schaffen, oft bei Temperaturen von minus 10 bis minus 20 Grad.",
+     "themen": [
+      "Sport",
+      "Welt & Internationales"
+     ],
+     "politisch": false,
+     "link": "https://www.icemarathon.com/",
+     "fragen": [
+      {
+       "typ": "kreuz",
+       "text": "Vermute zuerst: Was macht den Lauf besonders schwer? Dann hör genau hin.",
+       "optionen": [
+        "Die Kälte",
+        "Der Wind",
+        "Der Schnee am Boden",
+        "Die weite Anreise"
+       ],
+       "mehrere": true
+      },
+      {
+       "typ": "satz",
+       "text": "Warum nehmen Menschen so einen harten Lauf auf sich? Was meinst du?"
+      }
+     ]
+    },
+    {
+     "titel": "Wer soll singen?",
+     "kurz": "Die Zuschauer von logo! dürfen abstimmen: Wer aus dem Moderationsteam soll ein Weihnachtslied singen? Das Ergebnis kommt am 23. Dezember.",
+     "themen": [
+      "Kultur & Feiertage",
+      "Digitales & Medien"
+     ],
+     "politisch": false,
+     "link": "https://www.logo.de/abstimmung-weihnachtslied-moderatoren-100.html",
+     "fragen": [
+      {
+       "typ": "kreuz",
+       "text": "Was ist bei einer fairen Abstimmung wichtig?",
+       "optionen": [
+        "Jede Stimme zählt gleich viel",
+        "Ältere haben mehr Stimmen",
+        "Alle sehen, wer wen wählt",
+        "Niemand wird gedrängt"
+       ],
+       "mehrere": true
+      },
+      {
+       "typ": "satz",
+       "text": "Wer soll deiner Meinung nach singen? Begründe deine Wahl."
+      }
+     ]
+    }
+   ]
   }
  ]
 }
