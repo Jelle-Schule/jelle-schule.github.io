@@ -11991,6 +11991,184 @@
      ]
     }
    ]
+  },
+  {
+   "datum": "2026-12-15",
+   "wochentag": "Dienstag",
+   "zeit": "19:50",
+   "url": "https://www.zdf.de/video/magazine/logo-154/logo-vom-dienstag-15-dezember-2026-102",
+   "streitfrage": {
+    "text": "Sollten Fischer weniger fangen dürfen, auch wenn Fisch dann teurer wird?",
+    "optionen": [
+     "ja",
+     "nein",
+     "weiß ich noch nicht"
+    ]
+   },
+   "beitraege": [
+    {
+     "titel": "Unterricht in der U-Bahn",
+     "kurz": "In der Stadt Charkiw in der Ukraine gehen Kinder in einer U-Bahn-Station zur Schule. Dort können sie trotz des Krieges sicher lernen und ihre Freunde treffen.",
+     "themen": [
+      "Krieg & Konflikte",
+      "Schule & Bildung"
+     ],
+     "politisch": true,
+     "link": "https://www.logo.de/u-bahn-schule-charkiw-ukraine-100.html",
+     "fragen": [
+      {
+       "typ": "kreuz",
+       "text": "Was ermöglicht die U-Bahn-Schule den Kindern?",
+       "optionen": [
+        "Sicher lernen",
+        "Freunde treffen",
+        "Dort übernachten",
+        "Schneller den Abschluss machen"
+       ],
+       "mehrere": true
+      },
+      {
+       "typ": "satz",
+       "text": "Wie ist der Schultag dort anders als deiner? Achte auf zwei Dinge."
+      }
+     ]
+    },
+    {
+     "titel": "G20-Gipfel",
+     "kurz": "Der G20-Gipfel in Miami in den USA ist zu Ende. Die Länder haben eine gemeinsame Erklärung beschlossen. Der Klimawandel und der russische Angriff auf die Ukraine werden darin nicht genannt.",
+     "themen": [
+      "Welt & Internationales",
+      "Regierung & Parlament",
+      "Umwelt, Klima & Energie"
+     ],
+     "politisch": true,
+     "link": "https://www.zdfheute.de/politik/ausland/klima-g20-miami-erklaerung-klimawandel-100.html",
+     "fragen": [
+      {
+       "typ": "kreuz",
+       "text": "Vermute zuerst: Welche zwei Themen werden in der Erklärung der G20 nicht genannt?",
+       "optionen": [
+        "Wirtschaft",
+        "Klimawandel",
+        "Energie",
+        "Russlands Angriff auf die Ukraine"
+       ],
+       "mehrere": true
+      },
+      {
+       "typ": "satz",
+       "text": "Was kann passieren, wenn große Länder über ein Problem nicht gemeinsam reden?"
+      }
+     ]
+    },
+    {
+     "titel": "logo! erklärt: Fangquoten",
+     "kurz": "Fischer dürfen nicht so viel fangen, wie sie wollen. Dafür gibt es Regeln, die Fangquoten. Sie sollen die Fische vor Überfischung schützen.",
+     "themen": [
+      "Umwelt, Klima & Energie",
+      "Wirtschaft & Preise",
+      "Europa"
+     ],
+     "politisch": true,
+     "link": "https://www.logo.de/fangquoten-fischfang-einfach-erklaert-100.html",
+     "fragen": [
+      {
+       "typ": "kreuz",
+       "text": "Was legt eine Fangquote fest?",
+       "optionen": [
+        "Wie viel Fisch kosten darf",
+        "Wie viel Fisch gefangen werden darf",
+        "Wie viel Fisch man essen soll",
+        "Wie viele Fischer es geben darf"
+       ],
+       "mehrere": false
+      },
+      {
+       "typ": "satz",
+       "text": "Wen betreffen Fangquoten? Was ist für diese Menschen gut, was ist schwierig?"
+      }
+     ]
+    },
+    {
+     "titel": "Neue Euroscheine",
+     "kurz": "Die Europäische Zentralbank hat gezeigt, wie die neuen Euroscheine aussehen sollen. Anfang der 2030er-Jahre soll man damit bezahlen können. Die alten Scheine behalten ihren Wert.",
+     "themen": [
+      "Wirtschaft & Preise",
+      "Europa"
+     ],
+     "politisch": false,
+     "link": "https://www.logo.de/neue-euroscheine-ezb-100.html",
+     "fragen": [
+      {
+       "typ": "kreuz",
+       "text": "Vermute zuerst: Was ist auf den neuen Scheinen zu sehen? Dann schau genau hin.",
+       "optionen": [
+        "Berühmte Menschen",
+        "Vögel",
+        "Bekannte Schlösser",
+        "Flüsse"
+       ],
+       "mehrere": true
+      },
+      {
+       "typ": "satz",
+       "text": "Was würdest du auf einen Euroschein drucken? Warum passt das zu Europa?"
+      }
+     ]
+    },
+    {
+     "titel": "Faultierbaby",
+     "kurz": "Im Zoo in Schwerin ist ein Faultier geboren. Es ist ungefähr 20 Zentimeter groß. Im ersten Lebensjahr hält es sich vor allem am Bauch seiner Mutter fest.",
+     "themen": [
+      "Natur & Wissen"
+     ],
+     "politisch": false,
+     "link": "https://www.zdfheute.de/video/schwerin-faultier-baby-video-100.html",
+     "fragen": [
+      {
+       "typ": "kreuz",
+       "text": "Schätz zuerst: Wie schwer ist das Faultierbaby ungefähr?",
+       "optionen": [
+        "30 Gramm",
+        "300 Gramm",
+        "1 Kilo",
+        "3 Kilo"
+       ],
+       "mehrere": false
+      },
+      {
+       "typ": "satz",
+       "text": "Warum ist es für das Baby wichtig, sich an der Mutter festzuhalten?"
+      }
+     ]
+    },
+    {
+     "titel": "Foto des Monats",
+     "kurz": "Kinder schicken logo! ein Foto aus den Nachrichten, das sie beeindruckt hat. Dazu schreiben sie, warum sie es ausgesucht haben. logo! wählt daraus das Foto des Monats.",
+     "themen": [
+      "Digitales & Medien"
+     ],
+     "politisch": false,
+     "link": "https://www.logo.de/foto-des-monats-100.html",
+     "fragen": [
+      {
+       "typ": "kreuz",
+       "text": "Vermute zuerst: Warum wurde dieses Foto ausgesucht? Dann hör auf die Begründung.",
+       "optionen": [
+        "Es zeigt ein wichtiges Ereignis",
+        "Es löst starke Gefühle aus",
+        "Es sieht besonders schön aus",
+        "Es macht auf ein Problem aufmerksam"
+       ],
+       "mehrere": true
+      },
+      {
+       "typ": "satz",
+       "text": "Welches Bild aus den Nachrichten ist dir im Kopf geblieben? Warum?"
+      }
+     ]
+    }
+   ]
   }
  ]
 }
