@@ -12169,6 +12169,158 @@
      ]
     }
    ]
+  },
+  {
+   "datum": "2026-12-16",
+   "wochentag": "Mittwoch",
+   "zeit": "19:50",
+   "url": "https://www.zdf.de/video/magazine/logo-154/logo-vom-mittwoch-16-dezember-2026-102",
+   "streitfrage": {
+    "text": "Sollte Europa mehr Waren ohne Zoll aus fernen Ländern kaufen?",
+    "optionen": [
+     "ja",
+     "nein",
+     "weiß ich noch nicht"
+    ]
+   },
+   "beitraege": [
+    {
+     "titel": "Freihandelsabkommen der EU",
+     "kurz": "Die EU und Indien haben einen Vertrag über den Handel unterschrieben. Viele Zölle sollen sinken oder wegfallen. Zölle sind Gebühren auf Waren aus anderen Ländern. Das EU-Parlament muss noch zustimmen.",
+     "themen": [
+      "Europa",
+      "Wirtschaft & Preise",
+      "Welt & Internationales"
+     ],
+     "politisch": true,
+     "link": "https://www.logo.de/freihandel-einfach-erklaert-100.html",
+     "fragen": [
+      {
+       "typ": "kreuz",
+       "text": "Was ändert sich durch ein Freihandelsabkommen?",
+       "optionen": [
+        "Die Länder haben das gleiche Geld",
+        "Zölle sinken oder fallen weg",
+        "Waren werden kostenlos verschickt",
+        "Man darf ohne Pass einreisen"
+       ],
+       "mehrere": false
+      },
+      {
+       "typ": "satz",
+       "text": "Wer hat Vorteile, wenn Waren billiger ins Land kommen? Wer vielleicht Nachteile?"
+      }
+     ]
+    },
+    {
+     "titel": "Israelis und Palästinenser gehen zusammen zur Schule",
+     "kurz": "Zwischen Israelis und Palästinensern gibt es seit Langem einen schweren Konflikt. Trotzdem lernen an manchen Schulen Kinder aus beiden Gruppen gemeinsam, zum Beispiel in Jerusalem.",
+     "themen": [
+      "Krieg & Konflikte",
+      "Schule & Bildung",
+      "Gesellschaft & Zusammenleben"
+     ],
+     "politisch": true,
+     "link": "https://www.duda.news/welt/frieden-im-klassenzimmer-freundschaft-zwischen-juedin-araberin/",
+     "fragen": [
+      {
+       "typ": "kreuz",
+       "text": "Vermute zuerst: Was kann eine gemeinsame Schule schaffen? Dann hör genau hin.",
+       "optionen": [
+        "Freundschaften entstehen",
+        "Vorurteile werden weniger",
+        "Man versteht die andere Sprache",
+        "Der Konflikt ist dann gelöst"
+       ],
+       "mehrere": true
+      },
+      {
+       "typ": "satz",
+       "text": "Was kann an so einer Schule schwierig sein? Was hilft den Kindern?"
+      }
+     ]
+    },
+    {
+     "titel": "Handball-EM",
+     "kurz": "Die deutschen Handballerinnen haben bei der Europameisterschaft die Niederlande mit 31:29 besiegt. Damit sind sie Erste in ihrer Gruppe. Am Freitag spielen sie im Halbfinale gegen Ungarn.",
+     "themen": [
+      "Sport"
+     ],
+     "politisch": false,
+     "link": "https://www.zdfheute.de/sport/handball/em-frauen-2026-niederlande-deutschland-hauptrunde-100.html",
+     "fragen": [
+      {
+       "typ": "kreuz",
+       "text": "Was hat das deutsche Team bei der EM schon geschafft?",
+       "optionen": [
+        "Es steht im Halbfinale",
+        "Es steht im Finale",
+        "Es hat alle Spiele gewonnen",
+        "Es hat eine Medaille sicher"
+       ],
+       "mehrere": true
+      },
+      {
+       "typ": "satz",
+       "text": "Was braucht ein Team, um ein Spiel nach einem Rückstand noch zu gewinnen?"
+      }
+     ]
+    },
+    {
+     "titel": "Weihnachtsbaum-Umfrage",
+     "kurz": "Echt oder aus Plastik? Viel Schmuck oder wenig? logo! fragt, wie der Weihnachtsbaum bei Kindern zu Hause aussieht.",
+     "themen": [
+      "Kultur & Feiertage",
+      "Gesellschaft & Zusammenleben"
+     ],
+     "politisch": false,
+     "link": "https://www.logo.de/weihnachtsbaum-eure-meinung-100.html",
+     "fragen": [
+      {
+       "typ": "kreuz",
+       "text": "Vermute zuerst: Was ist den Befragten beim Baum wichtig? Dann hör genau hin.",
+       "optionen": [
+        "Dass er echt ist",
+        "Dass er bunt geschmückt ist",
+        "Dass alle zusammen schmücken",
+        "Dass er der Umwelt wenig schadet"
+       ],
+       "mehrere": true
+      },
+      {
+       "typ": "satz",
+       "text": "Echter Baum, Plastikbaum oder kein Baum: Was findest du am besten? Warum?"
+      }
+     ]
+    },
+    {
+     "titel": "logo! erklärt: Weihnachtsbaum",
+     "kurz": "Zu Weihnachten stellen viele Menschen einen Baum in die Wohnung und schmücken ihn. logo! erklärt, wie es zu diesem Brauch gekommen ist.",
+     "themen": [
+      "Kultur & Feiertage",
+      "Geschichte"
+     ],
+     "politisch": false,
+     "link": "https://www.logo.de/weihnachtsbaum-brauch-einfach-erklaert-100.html",
+     "fragen": [
+      {
+       "typ": "kreuz",
+       "text": "Vermute zuerst: Womit schmückte man die ersten Weihnachtsbäume?",
+       "optionen": [
+        "Mit Glaskugeln",
+        "Mit Äpfeln und Nüssen",
+        "Mit Lametta",
+        "Mit Lichterketten"
+       ],
+       "mehrere": false
+      },
+      {
+       "typ": "satz",
+       "text": "Warum nahm man im Winter wohl gerade einen grünen Baum? Achte auf die Erklärung."
+      }
+     ]
+    }
+   ]
   }
  ]
 }
