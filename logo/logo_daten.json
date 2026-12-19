@@ -12378,7 +12378,7 @@
        "optionen": [
         "Durch den Rundfunkbeitrag der Haushalte",
         "Nur durch Werbung",
-        "Durch Eintritt wie im Kino",
+        "Durch Steuern vom Staat",
         "Durch Spenden von Firmen"
        ],
        "mehrere": false
@@ -12493,7 +12493,7 @@
        "optionen": [
         "Nie in der Hand anzünden",
         "Blindgänger nicht aufheben",
-        "Raketen in eine Flasche stellen",
+        "Am offenen Fenster zünden",
         "Nur im Freien zünden"
        ],
        "mehrere": true
