@@ -12321,6 +12321,270 @@
      ]
     }
    ]
+  },
+  {
+   "datum": "2026-12-17",
+   "wochentag": "Donnerstag",
+   "zeit": "19:50",
+   "url": "https://www.zdf.de/video/magazine/logo-154/logo-vom-donnerstag-17-dezember-2026-102",
+   "streitfrage": {
+    "text": "Sollte TikTok für Kinder nachts automatisch gesperrt sein?",
+    "optionen": [
+     "ja",
+     "nein",
+     "weiß ich noch nicht"
+    ]
+   },
+   "beitraege": [
+    {
+     "titel": "Strafe für TikTok",
+     "kurz": "Die EU-Kommission hat TikTok eine Strafe von 1,91 Milliarden Euro auferlegt. Sie sagt: Die App ist so gebaut, dass man schwer aufhören kann, und schützt Kinder zu wenig. TikTok muss die App ändern und will sich wehren.",
+     "themen": [
+      "Digitales & Medien",
+      "Europa"
+     ],
+     "politisch": true,
+     "link": "https://www.logo.de/problem-mit-tiktok-einfach-erklaert-100.html",
+     "fragen": [
+      {
+       "typ": "kreuz",
+       "text": "Was wirft die EU TikTok vor?",
+       "optionen": [
+        "Die App macht es schwer, aufzuhören",
+        "Die App schützt Kinder zu wenig",
+        "Die App ist zu teuer",
+        "Die App zeigt zu wenig Werbung"
+       ],
+       "mehrere": true
+      },
+      {
+       "typ": "satz",
+       "text": "Was würde sich für dich ändern, wenn Videos nicht mehr endlos weiterlaufen?"
+      }
+     ]
+    },
+    {
+     "titel": "logo! erklärt: Öffentlich-rechtlicher Rundfunk",
+     "kurz": "Sender wie ARD, ZDF und KiKA gehören zum öffentlich-rechtlichen Rundfunk. Sie werden vor allem über den Rundfunkbeitrag bezahlt, den fast alle Haushalte zahlen. Sie sollen alle Menschen unabhängig informieren.",
+     "themen": [
+      "Digitales & Medien",
+      "Gesellschaft & Zusammenleben"
+     ],
+     "politisch": true,
+     "fragen": [
+      {
+       "typ": "kreuz",
+       "text": "Wie werden ARD und ZDF hauptsächlich bezahlt?",
+       "optionen": [
+        "Durch den Rundfunkbeitrag der Haushalte",
+        "Nur durch Werbung",
+        "Durch Eintritt wie im Kino",
+        "Durch Spenden von Firmen"
+       ],
+       "mehrere": false
+      },
+      {
+       "typ": "satz",
+       "text": "Warum ist es wichtig, dass Nachrichten unabhängig von der Regierung sind?"
+      }
+     ]
+    },
+    {
+     "titel": "Spendenaktion für Serbien",
+     "kurz": "Am 12. Dezember gab es in einer Sprengstoff-Fabrik in Barič in Serbien schwere Explosionen. Viele Menschen wurden verletzt, Tausende mussten ihre Häuser verlassen. In mehreren Ländern sammeln Menschen jetzt Spenden.",
+     "themen": [
+      "Welt & Internationales",
+      "Gesellschaft & Zusammenleben"
+     ],
+     "politisch": false,
+     "fragen": [
+      {
+       "typ": "kreuz",
+       "text": "Vermute zuerst: Was brauchen Menschen nach so einem Unglück am dringendsten? Dann hör genau hin.",
+       "optionen": [
+        "Eine Unterkunft",
+        "Ärztliche Hilfe",
+        "Geld für den Wiederaufbau",
+        "Warme Kleidung"
+       ],
+       "mehrere": true
+      },
+      {
+       "typ": "satz",
+       "text": "Warum bitten Hilfsorganisationen oft um Geld statt um Sachspenden?"
+      }
+     ]
+    },
+    {
+     "titel": "Hunderettung",
+     "kurz": "In diesem Beitrag geht es um die Rettung von Hunden. Hör genau hin, was passiert ist und wer geholfen hat.",
+     "themen": [
+      "Natur & Wissen",
+      "Gesellschaft & Zusammenleben"
+     ],
+     "politisch": false,
+     "fragen": [
+      {
+       "typ": "wort",
+       "text": "Wer hat bei der Rettung geholfen? Schreib es auf."
+      },
+      {
+       "typ": "satz",
+       "text": "Was würdest du tun, wenn du einen Hund in Not findest?"
+      }
+     ]
+    },
+    {
+     "titel": "Jugendkunstschule",
+     "kurz": "logo!-Reporterin Lara besucht eine Jugendkunstschule. Dort malen und basteln Kinder und Jugendliche in ihrer Freizeit und treffen andere kreative Leute.",
+     "themen": [
+      "Kultur & Feiertage",
+      "Schule & Bildung"
+     ],
+     "politisch": false,
+     "link": "https://www.logo.de/jugendkunstschule-kreativ-100.html",
+     "fragen": [
+      {
+       "typ": "kreuz",
+       "text": "Vermute zuerst: Was ist an einer Jugendkunstschule anders als im Kunstunterricht? Dann hör genau hin.",
+       "optionen": [
+        "Es gibt keine Noten",
+        "Man kommt freiwillig",
+        "Man hat mehr Zeit für ein Werk",
+        "Nur Erwachsene dürfen mitmachen"
+       ],
+       "mehrere": true
+      },
+      {
+       "typ": "satz",
+       "text": "Was würdest du dort gerne ausprobieren? Warum?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "datum": "2026-12-18",
+   "wochentag": "Freitag",
+   "zeit": "19:25",
+   "url": "https://www.zdf.de/video/magazine/logo-154/logo-vom-freitag-18-dezember-2026-102",
+   "streitfrage": {
+    "text": "Sollten Sportler wegen eines Krieges ihres Landes von Wettkämpfen ausgeschlossen werden?",
+    "optionen": [
+     "ja",
+     "nein",
+     "weiß ich noch nicht"
+    ]
+   },
+   "beitraege": [
+    {
+     "titel": "Gefährliche Böller",
+     "kurz": "Bald ist Silvester. Böller und Raketen können gefährlich sein, wenn man sie falsch benutzt. logo! erklärt, worauf man achten muss, damit nichts passiert.",
+     "themen": [
+      "Gewalt & Sicherheit",
+      "Kultur & Feiertage"
+     ],
+     "politisch": false,
+     "link": "https://www.logo.de/sicher-boellern-100.html",
+     "fragen": [
+      {
+       "typ": "kreuz",
+       "text": "Welche Regeln gelten beim Böllern?",
+       "optionen": [
+        "Nie in der Hand anzünden",
+        "Blindgänger nicht aufheben",
+        "Raketen in eine Flasche stellen",
+        "Nur im Freien zünden"
+       ],
+       "mehrere": true
+      },
+      {
+       "typ": "satz",
+       "text": "Warum sind Böller ohne Prüfzeichen besonders gefährlich?"
+      }
+     ]
+    },
+    {
+     "titel": "logo! erklärt: EU verbannt russische Sportler",
+     "kurz": "Die EU-Länder haben neue Strafen gegen Russland beschlossen, weil Russland Krieg gegen die Ukraine führt. Russische Mannschaften sollen bei Sport-Wettkämpfen in der EU nicht mehr antreten dürfen. Einzelne Sportler nur ohne russische Flagge.",
+     "themen": [
+      "Europa",
+      "Krieg & Konflikte",
+      "Sport"
+     ],
+     "politisch": true,
+     "fragen": [
+      {
+       "typ": "kreuz",
+       "text": "Was sollen einzelne russische Sportler in der EU noch dürfen?",
+       "optionen": [
+        "Als neutrale Sportler antreten",
+        "Unter russischer Flagge antreten",
+        "Gar nicht mehr antreten",
+        "Nur als Zuschauer kommen"
+       ],
+       "mehrere": false
+      },
+      {
+       "typ": "satz",
+       "text": "Wen trifft dieses Verbot? Ist das fair für die Sportler?"
+      }
+     ]
+    },
+    {
+     "titel": "Handball Frauen-EM",
+     "kurz": "Die deutschen Handballerinnen haben im EM-Halbfinale Ungarn mit 29:25 besiegt. Am Sonntag spielen sie im Finale um den Titel. Europameister war Deutschland noch nie.",
+     "themen": [
+      "Sport"
+     ],
+     "politisch": false,
+     "link": "https://www.zdfheute.de/sport/handball/em-frauen-2026-halbfinale-deutschland-ungarn-100.html",
+     "fragen": [
+      {
+       "typ": "kreuz",
+       "text": "Schätz zuerst: Wann stand Deutschland zuletzt in einem EM-Finale?",
+       "optionen": [
+        "2022",
+        "2010",
+        "1994",
+        "Noch nie"
+       ],
+       "mehrere": false
+      },
+      {
+       "typ": "satz",
+       "text": "Was macht ein Team stark, wenn es um alles geht?"
+      }
+     ]
+    },
+    {
+     "titel": "So geht Vogelfütterung im Winter",
+     "kurz": "Im Winter füttern viele Menschen Vögel. Fachleute raten zu passendem Futter wie Sonnenblumenkernen und Haferflocken. Futterstellen müssen sauber und trocken sein.",
+     "themen": [
+      "Natur & Wissen",
+      "Umwelt, Klima & Energie"
+     ],
+     "politisch": false,
+     "link": "https://www.logo.de/voegel-richtig-fuettern-100.html",
+     "fragen": [
+      {
+       "typ": "kreuz",
+       "text": "Welches Futter passt für Vögel im Winter?",
+       "optionen": [
+        "Sonnenblumenkerne",
+        "Haferflocken",
+        "Brot",
+        "Rosinen für Amseln"
+       ],
+       "mehrere": true
+      },
+      {
+       "typ": "satz",
+       "text": "Warum muss eine Futterstelle regelmäßig sauber gemacht werden?"
+      }
+     ]
+    }
+   ]
   }
  ]
 }
