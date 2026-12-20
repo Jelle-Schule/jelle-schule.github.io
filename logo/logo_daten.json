@@ -12585,6 +12585,179 @@
      ]
     }
    ]
+  },
+  {
+   "datum": "2026-12-19",
+   "wochentag": "Samstag",
+   "zeit": "19:50",
+   "url": "https://www.zdf.de/video/magazine/logo-154/logo-vom-samstag-19-dezember-2026-102",
+   "streitfrage": {
+    "text": "Sollten am Eingang von Weihnachtsmärkten die Taschen kontrolliert werden?",
+    "optionen": [
+     "ja",
+     "nein",
+     "weiß ich noch nicht"
+    ]
+   },
+   "beitraege": [
+    {
+     "titel": "10 Jahre Anschlag in Berlin",
+     "kurz": "Vor genau 10 Jahren, am 19. Dezember 2016, fuhr ein Terrorist mit einem Lastwagen absichtlich in einen Weihnachtsmarkt in Berlin. 13 Menschen starben. Mit einem Gottesdienst, Kerzen und Glockenläuten wurde an sie erinnert.",
+     "themen": [
+      "Gewalt & Sicherheit",
+      "Geschichte",
+      "Gesellschaft & Zusammenleben"
+     ],
+     "politisch": true,
+     "link": "https://www.logo.de/10-jahre-anschlag-weihnachtsmarkt-berlin-100.html",
+     "fragen": [
+      {
+       "typ": "kreuz",
+       "text": "Vermute zuerst: Wie erinnert Berlin an den Anschlag? Dann hör genau hin.",
+       "optionen": [
+        "Mit einem Gottesdienst",
+        "Mit Kerzen",
+        "Mit Glockenläuten",
+        "Mit einer Schweigeminute"
+       ],
+       "mehrere": true
+      },
+      {
+       "typ": "satz",
+       "text": "Warum ist es wichtig, auch nach 10 Jahren noch daran zu erinnern?"
+      }
+     ]
+    },
+    {
+     "titel": "Sicherheit auf Weihnachtsmärkten",
+     "kurz": "Auf Weihnachtsmärkten sind oft sehr viele Menschen unterwegs. Polizei, Ordnungsamt und Schausteller sorgen mit besonderen Schutzmaßnahmen dafür, dass alle sicher feiern können.",
+     "themen": [
+      "Gewalt & Sicherheit",
+      "Gesellschaft & Zusammenleben"
+     ],
+     "politisch": true,
+     "link": "https://www.logo.de/sicherheit-weihnachtsmarkt-einfach-erklaert-100.html",
+     "fragen": [
+      {
+       "typ": "kreuz",
+       "text": "Schätz zuerst: Womit werden Weihnachtsmärkte geschützt? Dann schau genau hin.",
+       "optionen": [
+        "Sperren an den Zufahrten",
+        "Mehr Polizei",
+        "Taschenkontrollen",
+        "Videokameras"
+       ],
+       "mehrere": true
+      },
+      {
+       "typ": "satz",
+       "text": "Was ist dir auf einem Weihnachtsmarkt wichtiger: Sicherheit oder Freiheit? Warum?"
+      }
+     ]
+    },
+    {
+     "titel": "Fledermäuse im Winter",
+     "kurz": "Fledermäuse halten im Winter Winterschlaf. logo! zeigt, wie die Tiere die kalte Jahreszeit überstehen.",
+     "themen": [
+      "Natur & Wissen",
+      "Umwelt, Klima & Energie"
+     ],
+     "politisch": false,
+     "fragen": [
+      {
+       "typ": "kreuz",
+       "text": "Warum halten Fledermäuse im Winter Winterschlaf?",
+       "optionen": [
+        "Sie finden kaum Insekten zum Fressen",
+        "Sie können bei Kälte nicht fliegen",
+        "Ihr Fell ist zu dünn für den Winter"
+       ],
+       "mehrere": false
+      },
+      {
+       "typ": "satz",
+       "text": "Was passiert, wenn Menschen eine Fledermaus im Winterschlaf stören?"
+      }
+     ]
+    },
+    {
+     "titel": "250 Jahre alte Zahnbürste",
+     "kurz": "In Potsdam haben Archäologen eine etwa 250 Jahre alte Zahnbürste aus Knochen und Schweineborsten gefunden. Sie lag nahe der früheren Wohnung von König Friedrich dem Großen. Ob er sie benutzt hat, ist aber nicht bewiesen.",
+     "themen": [
+      "Geschichte",
+      "Gesundheit & Ernährung"
+     ],
+     "politisch": false,
+     "fragen": [
+      {
+       "typ": "kreuz",
+       "text": "Woraus besteht die alte Zahnbürste?",
+       "optionen": [
+        "Knochen und Schweineborsten",
+        "Holz und Pferdehaare",
+        "Silber und Ziegenhaare"
+       ],
+       "mehrere": false
+      },
+      {
+       "typ": "satz",
+       "text": "Warum weiß man noch nicht sicher, ob die Bürste dem König gehörte?"
+      }
+     ]
+    },
+    {
+     "titel": "Eure Wunschzettel",
+     "kurz": "logo! hat gefragt, wie ihr eure Wunschzettel gestaltet. Zuschauerinnen und Zuschauer zeigen kreative Ideen, zum Beispiel einen bemalten Zweig mit einer Kugel für jeden Wunsch.",
+     "themen": [
+      "Kultur & Feiertage"
+     ],
+     "politisch": false,
+     "link": "https://www.logo.de/eure-weihnachtswuensche-104.html",
+     "fragen": [
+      {
+       "typ": "kreuz",
+       "text": "Vermute zuerst: Wie gestalten Kinder ihre Wunschzettel? Dann schau genau hin.",
+       "optionen": [
+        "Als Brief",
+        "Als gemaltes Bild",
+        "Als Notiz im Handy",
+        "Als Bastelarbeit"
+       ],
+       "mehrere": true
+      },
+      {
+       "typ": "satz",
+       "text": "Welcher Wunsch kostet kein Geld, ist dir aber trotzdem wichtig?"
+      }
+     ]
+    },
+    {
+     "titel": "Geschenke für Obdachlose",
+     "kurz": "Felix und Levi aus Berlin sammeln an ihrer Schule Weihnachtsgeschenke für Menschen ohne Zuhause. Ein warmes Bett, warmes Essen und Geschenke sind für Obdachlose nicht selbstverständlich.",
+     "themen": [
+      "Gesellschaft & Zusammenleben"
+     ],
+     "politisch": false,
+     "link": "https://www.logo.de/geschenke-fuer-obdachlose-100.html",
+     "fragen": [
+      {
+       "typ": "kreuz",
+       "text": "Vermute zuerst: Welche Geschenke helfen Obdachlosen im Winter? Dann hör genau hin.",
+       "optionen": [
+        "Warme Socken",
+        "Ein Schlafsack",
+        "Süßigkeiten",
+        "Duschgel und Zahnpasta"
+       ],
+       "mehrere": true
+      },
+      {
+       "typ": "satz",
+       "text": "Was könnte eure Klasse tun, um Menschen in Not zu helfen?"
+      }
+     ]
+    }
+   ]
   }
  ]
 }
