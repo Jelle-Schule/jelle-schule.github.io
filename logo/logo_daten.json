@@ -12758,6 +12758,151 @@
      ]
     }
    ]
+  },
+  {
+   "datum": "2026-12-20",
+   "wochentag": "Sonntag",
+   "zeit": "19:50",
+   "url": "https://www.zdf.de/video/magazine/logo-154/logo-vom-sonntag-20-dezember-2026-102",
+   "streitfrage": {
+    "text": "Sollten Kinder unter 13 KI-Helfer in Chat-Apps benutzen dürfen?",
+    "optionen": [
+     "ja",
+     "nein",
+     "weiß ich noch nicht"
+    ]
+   },
+   "beitraege": [
+    {
+     "titel": "Isabelle besucht das Friedensdorf",
+     "kurz": "Nicht alle Kinder auf der Welt können einfach zum Arzt gehen. Das Friedensdorf in Oberhausen holt kranke und verletzte Kinder nach Deutschland und hilft ihnen. logo!-Reporterin Isabelle war dort zu Besuch.",
+     "themen": [
+      "Gesundheit & Ernährung",
+      "Welt & Internationales",
+      "Gesellschaft & Zusammenleben"
+     ],
+     "politisch": false,
+     "link": "https://www.logo.de/isabelle-besucht-friedensdorf-100.html",
+     "fragen": [
+      {
+       "typ": "kreuz",
+       "text": "Wofür holt das Friedensdorf Kinder nach Deutschland?",
+       "optionen": [
+        "Damit sie medizinisch behandelt werden",
+        "Damit sie hier zur Schule gehen",
+        "Damit sie für immer hierbleiben",
+        "Damit sie bei Pflegefamilien leben"
+       ],
+       "mehrere": false
+      },
+      {
+       "typ": "satz",
+       "text": "Wie geht es wohl einem Kind, das krank und weit weg von zu Hause ist?"
+      }
+     ]
+    },
+    {
+     "titel": "logo! erklärt: WhatsApp-KI „Muse“",
+     "kurz": "In WhatsApp gibt es einen neuen KI-Helfer mit dem Namen „Muse“. Er kommt von der Firma Meta, der WhatsApp gehört. logo! erklärt, was die KI kann und worauf man achten sollte.",
+     "themen": [
+      "Digitales & Medien"
+     ],
+     "politisch": true,
+     "fragen": [
+      {
+       "typ": "kreuz",
+       "text": "Vermute zuerst: Was kann ein KI-Helfer in WhatsApp machen? Dann hör genau hin.",
+       "optionen": [
+        "Fragen beantworten",
+        "Texte schreiben",
+        "Reisen planen",
+        "Bilder erstellen"
+       ],
+       "mehrere": true
+      },
+      {
+       "typ": "satz",
+       "text": "Was würdest du einer KI im Chat nicht verraten? Warum?"
+      }
+     ]
+    },
+    {
+     "titel": "Mini-Mäusehäuser",
+     "kurz": "Winzig kleine Häuser – gebaut für Mäuse. logo! zeigt die Mini-Häuschen.",
+     "themen": [
+      "Natur & Wissen"
+     ],
+     "politisch": false,
+     "fragen": [
+      {
+       "typ": "kreuz",
+       "text": "Schätz zuerst: Wie groß ist so ein Mäusehaus? Dann schau genau hin.",
+       "optionen": [
+        "So groß wie eine Streichholzschachtel",
+        "So groß wie ein Schuhkarton",
+        "So groß wie ein Puppenhaus",
+        "So groß wie ein Briefkasten"
+       ],
+       "mehrere": false
+      },
+      {
+       "typ": "satz",
+       "text": "Warum baut jemand wohl Häuser für Mäuse? Was vermutest du?"
+      }
+     ]
+    },
+    {
+     "titel": "Sportler des Jahres",
+     "kurz": "In Baden-Baden wurden die Sportler des Jahres 2026 geehrt. Gewonnen haben Tennisspieler Alexander Zverev, Skirennfahrerin Emma Aicher und die Hockey-Nationalmannschaft der Männer. Abgestimmt haben Sportjournalistinnen und Sportjournalisten.",
+     "themen": [
+      "Sport"
+     ],
+     "politisch": false,
+     "fragen": [
+      {
+       "typ": "kreuz",
+       "text": "Wer wurde Sportlerin oder Sportler des Jahres 2026?",
+       "optionen": [
+        "Alexander Zverev",
+        "Emma Aicher",
+        "Darja Varfolomeev",
+        "Florian Wirtz"
+       ],
+       "mehrere": true
+      },
+      {
+       "typ": "satz",
+       "text": "Was muss eine Sportlerin oder ein Sportler tun, um für dich Vorbild zu sein?"
+      }
+     ]
+    },
+    {
+     "titel": "Handball-EM der Frauen: Finale",
+     "kurz": "Im Finale der Handball-Europameisterschaft haben die deutschen Frauen gegen Frankreich mit 18:28 verloren. Deutschland gewinnt damit Silber – die erste EM-Medaille seit 1994.",
+     "themen": [
+      "Sport"
+     ],
+     "politisch": false,
+     "link": "https://www.zdfheute.de/sport/handball/em-frauen-2026-finale-frankreich-deutschland-spielbericht-100.html",
+     "fragen": [
+      {
+       "typ": "kreuz",
+       "text": "Schätz zuerst: Welche Medaille holen die deutschen Handballerinnen?",
+       "optionen": [
+        "Gold",
+        "Silber",
+        "Bronze",
+        "Keine Medaille"
+       ],
+       "mehrere": false
+      },
+      {
+       "typ": "satz",
+       "text": "Wie fühlt man sich wohl nach einem verlorenen Finale, aber mit Silber?"
+      }
+     ]
+    }
+   ]
   }
  ]
 }
